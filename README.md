@@ -38,16 +38,17 @@ Then visit `http://localhost:8080`.
 
 1. **Photo:** your real photo is `assets/avni-goel.jpg` (arch-cropped by `.avatar-photo` in `styles.css`). Replace that file with any image you like — the hero updates automatically. `object-position` controls which part stays visible.
 2. **Favicon:** the stylised serif "A" monogram is `assets/favicon.svg`. Edit the colours or letterform there.
-2. **Colours:** edit the variables at the top of `styles.css`.
+3. **Colours:** edit the variables at the top of `styles.css`.
    - `html[data-theme="dark"]`... actually the defaults in `:root` are the dark theme (wine background, cream text, pink accents).
    - `html[data-theme="light"]` flips it to blush-paper background with burgundy ink, and the pink becomes raspberry. Doodles, avatar gradients and the theme-toggle thumb all follow those variables automatically.
-3. **Text:** all copy lives in `index.html`. Search for `Avni`, `Karutoki`, and the chapter headings in `#story`.
-4. **Writing side:** `#writing` and `#blog` are deliberately link-only editorial sections. Change their copy and URLs in `index.html` if the blog address ever changes.
-5. **Socials / email:** find `.socials` and `#contactForm`. The form opens the visitor's email app with a prefilled message — no backend needed.
-6. **Timeline:** `#story` is the ziddi.pro-style chapter scroll. Rename the five `.tl-item` chapters to match your actual story.
-7. **Projects:** the four cards in `#projects` include two live projects and two intentionally open slots. Replace the copy, stack tags and links with your real work — especially "Lab notes" and the "next slot".
-8. **Experience:** `#experience` uses honest first-year roles. Add internships, clubs, hackathons and dates as they happen.
-9. **Résumé:** edit `resume.html` (it has a `TODO` comment for school details, marks and dates). Then print it to PDF from the browser. The portfolio links to it from the nav and the `#resume` section.
+4. **Text:** all copy lives in `index.html`. Search for `Avni`, `Karutoki`, and the chapter headings in `#story`.
+5. **Writing side:** `#writing` and `#blog` are deliberately link-only editorial sections. Change their copy and URLs in `index.html` if the blog address ever changes.
+6. **Socials / email:** find `.socials` and `#contactForm`. Links include GitHub (`github.com/avni-karutoki`) and the new contact address `goelavni01@gmail.com`. The form opens the visitor's email app with a prefilled message — no backend needed.
+7. **Positioning:** Avni's engineering/B.Tech journey leads the page; Karutoki is presented as a distinct writing + creative wing near the end, after the résumé.
+8. **Timeline:** `#story` is the ziddi.pro-style chapter scroll. Rename the five `.tl-item` chapters to match your actual story.
+9. **Projects:** the four cards in `#projects` include two live projects and two intentionally open slots. Replace the copy, stack tags and links with your real work — especially "Lab notes" and the "next slot".
+10. **Experience:** `#experience` uses honest first-year roles. Add internships, clubs, hackathons and dates as they happen.
+11. **Résumé:** edit `resume.html` (it has a `TODO` comment for school details, marks and dates). Then print it to PDF from the browser. The portfolio links to it from the nav and the `#resume` section.
 
 ## Interactions included
 
