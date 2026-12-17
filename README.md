@@ -1,0 +1,58 @@
+# Karutoki — Avni Goel's portfolio
+
+A self-contained, burgundy-and-cream editorial portfolio for **Avni Goel** — B.Tech CSE–AI student, developer and writer. It centres the professional journey (About, Story, Projects, Experience, Résumé) with hand-drawn doodles, a dark/light theme and a ziddi.pro-inspired scroll timeline. **Karutoki** is presented separately as the writing side, with clean editorial links to [Karutoki Blogs](https://karutoki-blogs.vercel.app/) — no post previews or embedded site window.
+
+**Live locally:** `http://localhost:8080` while the `python -m http.server 8080` terminal is running.
+
+## Files
+
+| File | What it is |
+| --- | --- |
+| `index.html` | All content and inline SVG artwork (doodle icons + illustrated avatar) |
+| `styles.css` | Design tokens, light/dark themes, layout, animation keyframes |
+| `script.js` | Theme toggle, cursor, reveal, tilt, magnetic buttons, typing, counters, mailto form |
+| `resume.html` | Standalone, print-ready A4 résumé — open it and use Print → Save as PDF |
+
+No build step, no dependencies. Fonts load from Google Fonts; everything else is local.
+
+## Run it
+
+Just open `index.html` in a browser, or serve the folder:
+
+```bash
+# Python
+python -m http.server 8080
+
+# Node (npx)
+npx serve .
+```
+
+Then visit `http://localhost:8080`.
+
+## Deploy
+
+- **Vercel / Netlify / Cloudflare Pages:** drag-drop this folder, or connect a GitHub repo. Build command: *none*. Output/publish directory: `.` (root).
+- **GitHub Pages:** push these files to a repo and enable Pages from the `main` branch root.
+
+## Make it yours
+
+1. **Photo:** the hero uses an illustrated SVG avatar. Replace the whole `<svg class="avatar-art">…</svg>` block inside `.visual-frame` with `<img class="avatar-art" src="your-photo.jpg" alt="Avni Goel">` and drop the image in the folder.
+2. **Colours:** edit the variables at the top of `styles.css`.
+   - `html[data-theme="dark"]`... actually the defaults in `:root` are the dark theme (wine background, cream text, pink accents).
+   - `html[data-theme="light"]` flips it to blush-paper background with burgundy ink, and the pink becomes raspberry. Doodles, avatar gradients and the theme-toggle thumb all follow those variables automatically.
+3. **Text:** all copy lives in `index.html`. Search for `Avni`, `Karutoki`, and the chapter headings in `#story`.
+4. **Writing side:** `#writing` and `#blog` are deliberately link-only editorial sections. Change their copy and URLs in `index.html` if the blog address ever changes.
+5. **Socials / email:** find `.socials` and `#contactForm`. The form opens the visitor's email app with a prefilled message — no backend needed.
+6. **Timeline:** `#story` is the ziddi.pro-style chapter scroll. Rename the five `.tl-item` chapters to match your actual story.
+7. **Projects:** the four cards in `#projects` include two live projects and two intentionally open slots. Replace the copy, stack tags and links with your real work — especially "Lab notes" and the "next slot".
+8. **Experience:** `#experience` uses honest first-year roles. Add internships, clubs, hackathons and dates as they happen.
+9. **Résumé:** edit `resume.html` (it has a `TODO` comment for school details, marks and dates). Then print it to PDF from the browser. The portfolio links to it from the nav and the `#resume` section.
+
+## Interactions included
+
+- Custom lerped cursor + magnetic buttons + 3D tilt on cards
+- IntersectionObserver scroll reveals with staggered delays
+- Hero doodle parallax on pointer move, scroll parallax on the title
+- Rotating typed line, count-up stats, infinite marquee
+- Sticky nav with active-section highlighting and scroll progress bar
+- Mobile full-screen menu, accessible focus states, `prefers-reduced-motion` support
