@@ -25,11 +25,14 @@
   applyTheme(root.dataset.theme);
   themeToggle?.addEventListener('click', () => applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
 
-  /* ---------------- interface sounds (on by default, no audio files) ---------------- */
+  /* ---------------- interface sounds (Web Audio, no audio files) ---------------- */
+  const soundBtn = $('#soundBtn');
+  let soundOn = localStorage.getItem('karutoki-sound') !== 'off';
   let audioCtx = null;
   let lastSoundAt = 0;
 
   function getAudio() {
+    if (!soundOn) return null;
     try {
       const AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return null;
@@ -55,7 +58,7 @@
   }
 
   function playClick(kind) {
-    if (Date.now() - lastSoundAt < 45) return;
+    if (!soundOn || Date.now() - lastSoundAt < 45) return;
     lastSoundAt = Date.now();
     const ctx = getAudio();
     if (!ctx) return;
@@ -69,15 +72,29 @@
     }
   }
 
+  function syncSoundButton() {
+    if (!soundBtn) return;
+    soundBtn.classList.toggle('muted', !soundOn);
+    soundBtn.setAttribute('aria-label', soundOn ? 'Mute sounds' : 'Unmute sounds');
+  }
+  syncSoundButton();
+  soundBtn?.addEventListener('click', () => {
+    soundOn = !soundOn;
+    localStorage.setItem('karutoki-sound', soundOn ? 'on' : 'off');
+    syncSoundButton();
+    if (soundOn) playClick('primary');
+  });
+
   document.addEventListener('pointerdown', (e) => {
     const el = e.target.closest('a, button, input, textarea, .chips span, .tilt, .project-card');
+    if (!el || el === soundBtn) return;
     const kind = el?.classList.contains('solid-btn') || el?.classList.contains('big-cta') ? 'primary'
       : el === themeToggle ? 'toggle' : 'tap';
     playClick(kind);
   });
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Enter' && e.key !== ' ') return;
-    if (!e.target.closest('a, button')) return;
+    if (!e.target.closest('a, button') || e.target === soundBtn) return;
     playClick(e.target.classList.contains('solid-btn') ? 'primary' : 'tap');
   });
 

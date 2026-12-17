@@ -52,7 +52,7 @@ Then visit `http://localhost:8080`.
 
 ## Interactions included
 
-- Soft Web Audio click sounds on every click by default — no audio files, no toggle. Browsers enable sound after the first interaction.
+- Soft Web Audio click sounds on every click by default, with a small speaker button beside the theme switch to mute/unmute (remembered). No audio files. Browsers enable sound after the first interaction.
 - Custom lerped cursor + magnetic buttons + 3D tilt on cards
 - IntersectionObserver scroll reveals with staggered delays
 - Hero doodle parallax on pointer move, scroll parallax on the title

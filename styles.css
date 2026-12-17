@@ -173,6 +173,19 @@ body.cursor-hover .cursor-ring { width: 66px; height: 66px; background: color-mi
 .nav-link:hover::after, .nav-link.is-active::after { transform: scaleX(1); }
 
 .nav-actions { display: flex; align-items: center; gap: 14px; }
+.sound-btn {
+  width: 34px; height: 34px; display: grid; place-items: center; flex-shrink: 0;
+  border: 1px solid var(--line-strong); border-radius: 50%;
+  background: var(--surface); color: var(--pink);
+  transition: color 0.3s, border-color 0.3s, transform 0.3s var(--ease);
+}
+.sound-btn:hover { border-color: var(--pink); transform: scale(1.06); }
+.sound-btn svg { width: 17px; height: 17px; fill: currentColor; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.sound-btn svg .wave, .sound-btn svg .cross { fill: none; }
+.sound-btn svg .cross { display: none; }
+.sound-btn.muted { color: var(--muted); }
+.sound-btn.muted .wave { display: none; }
+.sound-btn.muted .cross { display: block; }
 .theme-toggle {
   position: relative; width: 68px; height: 34px; border: 1px solid var(--line-strong);
   border-radius: 40px; background: var(--surface); flex-shrink: 0;
