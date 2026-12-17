@@ -261,6 +261,12 @@ body.menu-open .mobile-menu { opacity: 1; visibility: visible; transform: none; 
 .visual-halo { position: absolute; inset: -12%; background: radial-gradient(circle, color-mix(in srgb, var(--wine-bright) 45%, transparent), transparent 65%); filter: blur(20px); }
 .visual-frame { position: relative; filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.35)); }
 .avatar-art { display: block; width: 100%; height: auto; }
+.avatar-photo {
+  aspect-ratio: 4 / 5; object-fit: cover; object-position: center 22%;
+  border-radius: 220px 220px 10px 10px;
+  border: 1px solid color-mix(in srgb, var(--cream) 42%, transparent);
+  filter: contrast(1.04) saturate(0.92);
+}
 .float-sticker {
   position: absolute; display: flex; align-items: center; gap: 7px; padding: 8px 14px;
   background: var(--paper); color: var(--wine-deep); border-radius: 100px;

@@ -25,6 +25,62 @@
   applyTheme(root.dataset.theme);
   themeToggle?.addEventListener('click', () => applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
 
+  /* ---------------- interface sounds (on by default, no audio files) ---------------- */
+  let audioCtx = null;
+  let lastSoundAt = 0;
+
+  function getAudio() {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    } catch (_) { return null; }
+  }
+
+  function tone(ctx, freq, dur, type, gain, slideTo, delay = 0) {
+    const t = ctx.currentTime + delay;
+    const osc = ctx.createOscillator();
+    const vol = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, t);
+    if (slideTo) osc.frequency.exponentialRampToValueAtTime(slideTo, t + dur);
+    vol.gain.setValueAtTime(0.0001, t);
+    vol.gain.exponentialRampToValueAtTime(gain, t + 0.008);
+    vol.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(vol).connect(ctx.destination);
+    osc.start(t);
+    osc.stop(t + dur + 0.03);
+  }
+
+  function playClick(kind) {
+    if (Date.now() - lastSoundAt < 45) return;
+    lastSoundAt = Date.now();
+    const ctx = getAudio();
+    if (!ctx) return;
+    if (kind === 'primary') {
+      tone(ctx, 760, 0.11, 'triangle', 0.045, 1020);
+      tone(ctx, 1140, 0.09, 'sine', 0.018, 1320, 0.05);
+    } else if (kind === 'toggle') {
+      tone(ctx, 600, 0.09, 'sine', 0.035, 380);
+    } else {
+      tone(ctx, 620, 0.055, 'triangle', 0.026, 480);
+    }
+  }
+
+  document.addEventListener('pointerdown', (e) => {
+    const el = e.target.closest('a, button, input, textarea, .chips span, .tilt, .project-card');
+    const kind = el?.classList.contains('solid-btn') || el?.classList.contains('big-cta') ? 'primary'
+      : el === themeToggle ? 'toggle' : 'tap';
+    playClick(kind);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    if (!e.target.closest('a, button')) return;
+    playClick(e.target.classList.contains('solid-btn') ? 'primary' : 'tap');
+  });
+
   /* ---------------- mobile menu ---------------- */
   const menuBtn = $('#menuBtn');
   const mobileMenu = $('#mobileMenu');
@@ -212,7 +268,7 @@
     const message = $('#cMessage')?.value.trim() || '';
     const subject = encodeURIComponent(`Hello Karutoki — a note from ${name}`);
     const body = encodeURIComponent(`${message}\n\n— ${name}\n${email}`);
-    window.location.href = `mailto:karutokiblogs@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:goelavni01@gmail.com?subject=${subject}&body=${body}`;
   });
 
   /* ---------------- small polish: year in footer ---------------- */
