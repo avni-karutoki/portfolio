@@ -219,7 +219,7 @@
   /* ---------------- typed line ---------------- */
   const typed = $('#typed');
   if (typed && !reduced) {
-    const phrases = ['writing poems', 'learning AI', 'drawing doodles', 'drinking chai', 'being a first-year'];
+    const phrases = ['writing poems', 'learning AI', 'drawing doodles', 'drinking coffee', 'being a first-year'];
     let pi = 0, ci = 0, erasing = false;
     function tick() {
       const full = phrases[pi];
