@@ -36,7 +36,8 @@ Then visit `http://localhost:8080`.
 
 ## Make it yours
 
-1. **Photo:** the hero uses an illustrated SVG avatar. Replace the whole `<svg class="avatar-art">…</svg>` block inside `.visual-frame` with `<img class="avatar-art" src="your-photo.jpg" alt="Avni Goel">` and drop the image in the folder.
+1. **Photo:** your real photo is `assets/avni-goel.jpg` (arch-cropped by `.avatar-photo` in `styles.css`). Replace that file with any image you like — the hero updates automatically. `object-position` controls which part stays visible.
+2. **Favicon:** the stylised serif "A" monogram is `assets/favicon.svg`. Edit the colours or letterform there.
 2. **Colours:** edit the variables at the top of `styles.css`.
    - `html[data-theme="dark"]`... actually the defaults in `:root` are the dark theme (wine background, cream text, pink accents).
    - `html[data-theme="light"]` flips it to blush-paper background with burgundy ink, and the pink becomes raspberry. Doodles, avatar gradients and the theme-toggle thumb all follow those variables automatically.
@@ -50,6 +51,7 @@ Then visit `http://localhost:8080`.
 
 ## Interactions included
 
+- Soft Web Audio click sounds on every click by default — no audio files, no toggle. Browsers enable sound after the first interaction.
 - Custom lerped cursor + magnetic buttons + 3D tilt on cards
 - IntersectionObserver scroll reveals with staggered delays
 - Hero doodle parallax on pointer move, scroll parallax on the title
