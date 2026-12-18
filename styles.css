@@ -960,7 +960,6 @@ html[data-theme="light"] .gh-cell.l4 { background: #7d2236; }
   display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 26px;
   animation: fadeUp 0.9s 0.65s var(--ease) both;
 }
-.hero-socials-label { font-family: var(--script); font-size: 1.35rem; color: var(--pink); margin-right: 4px; }
 .hsoc {
   width: 34px; height: 34px; display: grid; place-items: center; border-radius: 8px;
   color: var(--cream-dim);
