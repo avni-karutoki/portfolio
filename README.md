@@ -8,7 +8,12 @@ A self-contained, burgundy-and-cream editorial portfolio for **Avni Goel** — B
 
 | File | What it is |
 | --- | --- |
-| `index.html` | All content and inline SVG artwork (doodle icons + illustrated avatar) |
+| `index.html` | Home — hero, marquee and "Pick a door" page highlights |
+| `about.html` | About Avni — story timeline, what I do, process and toolkit |
+| `projects.html` | Selected projects |
+| `experience.html` | Experience and proof of work |
+| `writing.html` | Karutoki — the writing/creative side (link-only, no previews) |
+| `contact.html` | Contact form and socials |
 | `styles.css` | Design tokens, light/dark themes, layout, animation keyframes |
 | `script.js` | Theme toggle, cursor, reveal, tilt, magnetic buttons, typing, counters, mailto form |
 | `resume.html` | Standalone, print-ready A4 résumé — open it and use Print → Save as PDF |
@@ -42,7 +47,7 @@ Then visit `http://localhost:8080`.
    - `html[data-theme="dark"]`... actually the defaults in `:root` are the dark theme (wine background, cream text, pink accents).
    - `html[data-theme="light"]` flips it to blush-paper background with burgundy ink, and the pink becomes raspberry. Doodles, avatar gradients and the theme-toggle thumb all follow those variables automatically.
 4. **Text:** all copy lives in `index.html`. Search for `Avni`, `Karutoki`, and the chapter headings in `#story`.
-5. **Writing side:** `#writing` and `#blog` are deliberately link-only editorial sections. Change their copy and URLs in `index.html` if the blog address ever changes.
+5. **Writing side:** `writing.html` is deliberately link-only editorial content. Change its copy and URLs if the blog address ever changes.
 6. **Socials / email:** find `.socials` and `#contactForm`. Links include GitHub (`github.com/avni-karutoki`) and the new contact address `goelavni01@gmail.com`. The form opens the visitor's email app with a prefilled message — no backend needed.
 7. **Positioning:** Avni's engineering/B.Tech journey leads the page; Karutoki is presented as a distinct writing + creative wing near the end, after the résumé.
 8. **Timeline:** `#story` is the ziddi.pro-style chapter scroll. Rename the five `.tl-item` chapters to match your actual story.
