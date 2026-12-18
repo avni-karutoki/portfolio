@@ -1,134 +1,113 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Résumé of Avni Goel (Karutoki) — B.Tech CSE–AI student and writer.">
-  <title>Avni Goel — Résumé</title>
+  <meta name="description" content="Résumé of Avni Goel — B.Tech CSE–AI student, developer and writer (Karutoki).">
+  <meta name="theme-color" content="#15090d">
+  <title>Résumé — Avni Goel</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
   <style>
-    :root { --wine: #7d2236; --deep: #49121f; --ink: #2b1018; --muted: #7a5c62; --paper: #fffdfa; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #1a0c11; color: var(--ink); font-family: "Space Grotesk", system-ui, sans-serif; line-height: 1.5; padding: 40px 16px; }
-    .bar { max-width: 210mm; margin: 0 auto 18px; display: flex; justify-content: space-between; align-items: center; gap: 16px; color: #f5e9de; }
-    .bar a { color: #f0a7b6; font-size: .78rem; text-decoration: none; border-bottom: 1px solid currentColor; }
-    .bar button { background: var(--wine); color: #fff; border: 1px solid #b1435c; padding: 10px 20px; border-radius: 100px; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; cursor: pointer; }
-    .sheet { max-width: 210mm; margin: 0 auto; background: var(--paper); padding: 22mm 20mm; box-shadow: 0 30px 80px rgba(0,0,0,.4); }
-    h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 3rem; font-weight: 600; letter-spacing: .02em; margin: 0; line-height: 1; }
-    .role { color: var(--wine); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; margin-top: 10px; }
-    .contact { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .72rem; color: var(--muted); margin-top: 16px; }
-    .contact a { color: var(--wine); text-decoration: none; }
-    .rule { height: 3px; background: var(--wine); margin: 24px 0 26px; }
-    section { margin-bottom: 22px; break-inside: avoid; }
-    h2 { font-size: .65rem; letter-spacing: .22em; text-transform: uppercase; color: var(--wine); border-bottom: 1px solid rgba(125,34,54,.25); padding-bottom: 6px; margin: 0 0 12px; }
-    .item { margin-bottom: 14px; }
-    .item-top { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; flex-wrap: wrap; }
-    .item h3 { font-size: .95rem; font-weight: 600; margin: 0; }
-    .item .meta { font-size: .68rem; color: var(--wine); letter-spacing: .04em; }
-    .item p { font-size: .78rem; color: #4a3238; margin: 5px 0 0; }
-    .skills { display: flex; flex-wrap: wrap; gap: 7px; }
-    .skills span { border: 1px solid rgba(125,34,54,.3); border-radius: 100px; padding: 5px 12px; font-size: .7rem; }
-    .foot { margin-top: 30px; border-top: 1px solid rgba(125,34,54,.2); padding-top: 12px; font-size: .66rem; color: var(--muted); display: flex; justify-content: space-between; }
-    .note { color: #f0a7b6; font-size: .7rem; max-width: 210mm; margin: 14px auto 0; opacity: .8; }
-    @page { size: A4; margin: 0; }
     @media print {
-      body { background: #fff; padding: 0; }
-      .bar, .note { display: none !important; }
-      .sheet { box-shadow: none; max-width: none; padding: 18mm 16mm; }
-      a { color: var(--ink) !important; }
-      section { break-inside: avoid; }
+      body { background: #fff !important; color: #1c1c1c !important; }
+      .nav, .footer, .mobile-menu, .grain, .cursor-star, .sparkle-bit, .scroll-progress, .page-wipe, .skip-link { display: none !important; }
+      .section { background: #fff !important; padding: 18px 0 !important; border: 0 !important; }
+      .section::before { display: none !important; }
+      .section * { color: #222 !important; border-color: #ccc !important; }
+      .page-main { animation: none; }
     }
-    @media (max-width: 600px) { .sheet { padding: 28px 22px; } h1 { font-size: 2.2rem; } }
   </style>
 </head>
 <body>
-  <div class="bar no-print">
-    <a href="index.html">← back to the portfolio</a>
-    <button type="button" onclick="window.print()">Print / Save as PDF ↗</button>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="page-wipe" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <div class="cursor-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1.5c.8 6.4 4.1 9.7 10.5 10.5-6.4.8-9.7 4.1-10.5 10.5C11.2 16.1 7.9 12.8 1.5 12 7.9 11.2 11.2 7.9 12 1.5Z"/></svg><span class="cursor-label"></span></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="index.html" aria-label="Avni Goel, back to home">
+      <span class="brand-mark">A<span class="brand-star">✦</span></span>
+      <span class="brand-text"><strong>Avni Goel</strong><small>b.tech cse–ai · writer</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+      <a href="about.html" class="nav-link" data-page="about.html">About</a>
+      <a href="projects.html" class="nav-link" data-page="projects.html">Projects</a>
+      <a href="experience.html" class="nav-link" data-page="experience.html">Experience</a>
+      <a href="writing.html" class="nav-link" data-page="writing.html">Writing</a>
+      <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="sound-btn" id="soundBtn" aria-label="Mute sounds" title="Toggle sounds">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 9v6h4l5 4V5L8 9H4Z"/>
+          <path class="wave" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/>
+          <path class="cross" d="m17 9 5 6m0-6-5 6"/>
+        </svg>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme" title="Switch colour theme">
+        <span class="t-icon sun" aria-hidden="true">☀</span>
+        <span class="t-icon moon" aria-hidden="true">☾</span>
+        <span class="t-thumb" aria-hidden="true"></span>
+      </button>
+      <a href="resume.html" class="pill-btn nav-cta magnetic is-active">Résumé <span aria-hidden="true">↗</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="index.html" data-page="index.html"><span>01</span> Home</a>
+      <a href="about.html" data-page="about.html"><span>02</span> About</a>
+      <a href="projects.html" data-page="projects.html"><span>03</span> Projects</a>
+      <a href="experience.html" data-page="experience.html"><span>04</span> Experience</a>
+      <a href="writing.html" data-page="writing.html"><span>05</span> Writing</a>
+      <a href="resume.html" data-page="resume.html"><span>06</span> Résumé</a>
+      <a href="contact.html" data-page="contact.html"><span>07</span> Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">✦ words, wires & wonder</div>
   </div>
 
-  <main class="sheet">
-    <header>
-      <h1>Avni Goel</h1>
-      <div class="role">B.Tech CSE–AI Student · Writer · Karutoki</div>
-      <div class="contact">
-        <a href="mailto:goelavni01@gmail.com">goelavni01@gmail.com</a>
-        <a href="https://karutoki-blogs.vercel.app/">karutoki-blogs.vercel.app</a>
-        <a href="https://www.linkedin.com/in/avni-karutoki">linkedin.com/in/avni-karutoki</a>
-        <span>Based in India · open to remote</span>
-      </div>
-    </header>
-    <div class="rule"></div>
+  <main id="main" class="page-main">
+    <section class="section section-dark page-top resume-minimal">
+      <div class="wrap resume-minimal-inner">
+        <span class="kicker" data-reveal>✦ RÉSUMÉ</span>
+        <h1 class="resume-title" data-reveal>Résumé</h1>
 
-    <!-- TODO: add your school, board, percentages and exact start year below. -->
-    <section>
-      <h2>Education</h2>
-      <div class="item">
-        <div class="item-top"><h3>B.Tech, Computer Science &amp; Artificial Intelligence</h3><span class="meta">2026 — Present</span></div>
-        <p>First year. Focus: programming fundamentals, mathematics for AI, and how the web works.</p>
+        <p class="resume-summary" data-reveal>I'm Avni Goel — a first-year B.Tech student in Computer Science &amp; Artificial Intelligence. I build small, real things on the web, learn in public, and write under the name <strong>Karutoki</strong>.</p>
+
+        <!-- TODO: replace the href below with your Google Drive file link,
+             and swap .drive-frame for: <iframe src="https://drive.google.com/file/d/YOUR_ID/preview" ...></iframe> -->
+        <p class="resume-drive-line" data-reveal>Avni Goel's résumé/CV:
+          <a href="#" id="drivePdf" class="drive-link is-placeholder">Google Drive — link coming soon <span aria-hidden="true">↗</span></a>
+        </p>
+
+        <div class="drive-frame" data-reveal>
+          <span class="drive-frame-badge">PDF PREVIEW</span>
+          <p>Your résumé PDF will appear here<br>once the Drive link is added.</p>
+        </div>
+
+        <p class="resume-pointers" data-reveal>For a structured breakdown of experience and work, see
+          <a href="experience.html">Experience</a> and <a href="projects.html">Projects</a>.
+          To say hello, or request a PDF copy directly, use <a href="contact.html">Contact</a>.</p>
       </div>
     </section>
-
-    <section>
-      <h2>Experience</h2>
-      <div class="item">
-        <div class="item-top"><h3>Founder &amp; Writer — Karutoki Blogs</h3><span class="meta">2026 — Present</span></div>
-        <p>Started and run a publication for poems, blogs and midnight talks. Write, edit, and ship a themed reading experience with a small but real readership.</p>
-      </div>
-      <div class="item">
-        <div class="item-top"><h3>Volunteer &amp; Participant — College Events</h3><span class="meta">2026</span></div>
-        <p>Supported events and communities on campus; learned coordination and teamwork outside the syllabus.</p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Projects</h2>
-      <div class="item">
-        <div class="item-top"><h3>Karutoki Blogs</h3><span class="meta">Live · Next.js, Vercel</span></div>
-        <p>A writer-led publication with six reader-chosen themes, a searchable archive, tags and a newsletter.</p>
-      </div>
-      <div class="item">
-        <div class="item-top"><h3>Personal Portfolio</h3><span class="meta">Live · HTML, CSS, JavaScript</span></div>
-        <p>A self-contained, two-theme portfolio with a scroll timeline, project and experience records, and a separate writing-side link.</p>
-      </div>
-      <div class="item">
-        <div class="item-top"><h3>Lab Notes</h3><span class="meta">In progress · Python, NumPy</span></div>
-        <p>Small AI/ML experiments and notes published as they become honest enough to share.</p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Writing</h2>
-      <p style="font-size:.78rem;margin:0">Published poems, blogs and midnight talks at <a href="https://karutoki-blogs.vercel.app/writings">karutoki-blogs.vercel.app/writings</a> — including <em>I was supposed to be A DOCTOR.</em>, <em>a sweet desire</em> and <em>tu kar legi yaar!</em></p>
-    </section>
-
-    <section>
-      <h2>Skills</h2>
-      <div class="skills">
-        <span>Python</span><span>C</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span><span>Next.js (basics)</span><span>Figma</span><span>Notion</span><span>Writing &amp; Editing</span>
-      </div>
-    </section>
-
-    <section>
-      <h2>Elsewhere</h2>
-      <div class="contact" style="margin-top:0">
-        <a href="https://github.com/avni-karutoki">GitHub</a>
-        <a href="https://medium.com/@goelavni01">Medium</a>
-        <a href="https://substack.com/@karutoki">Substack</a>
-        <a href="https://x.com/avnikarutoki">X</a>
-        <a href="https://www.linkedin.com/in/avni-karutoki">LinkedIn</a>
-      </div>
-    </section>
-
-    <div class="foot"><span>Avni Goel · Karutoki</span><span>Résumé · 2026</span></div>
   </main>
 
-  <p class="note">Tip: edit the details in this file, then use Chrome's print dialog → “Save as PDF” for a one-page A4 résumé.</p>
-  <script>
-    if (location.hash === '#print') { window.addEventListener('load', () => setTimeout(() => window.print(), 300)); }
-  </script>
+  <footer class="footer">
+    <div class="wrap foot-inner">
+      <a class="brand foot-brand" href="index.html"><span class="brand-mark">A<span class="brand-star">✦</span></span><span class="brand-text"><strong>Avni Goel</strong><small>b.tech cse–ai · writer</small></span></a>
+      <p>© 2026 Avni Goel. Built with curiosity &amp; too much coffee.</p>
+      <a href="index.html" class="back-top magnetic">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
