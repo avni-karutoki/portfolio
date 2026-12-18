@@ -971,6 +971,7 @@ html[data-theme="light"] .gh-cell.l4 { background: #7d2236; }
   stroke-linecap: round; stroke-linejoin: round;
 }
 .hsoc:hover { color: #fff; background: var(--wine); border-color: var(--wine-bright); transform: translateY(-4px); }
+.hsoc-kb svg { stroke-width: 1.8; }
 
 /* ---------- animations ---------- */
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
