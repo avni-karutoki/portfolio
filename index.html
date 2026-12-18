@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Avni Goel — B.Tech CSE–AI student, developer and writer. Her professional portfolio for the journey so far; Karutoki is her writing side, a home for poems, blogs and midnight talks.">
-  <meta name="theme-color" content="#160b0e">
-  <title>Avni Goel — B.Tech CSE–AI Student & Developer</title>
+  <meta name="description" content="Avni Goel — B.Tech CSE–AI student, developer and writer. Her professional portfolio for the journey so far; Karutoki is her writing side.">
+  <meta name="theme-color" content="#15090d">
+  <title>Avni Goel | An ambitious nerdy girl</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,9 +15,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- ============ reusable hand-drawn doodle symbols ============ -->
-  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <symbol id="d-star" viewBox="0 0 24 24"><path d="M12 1.5c.7 6.2 4.3 9.8 10.5 10.5C16.3 12.7 12.7 16.3 12 22.5c-.7-6.2-4.3-9.8-10.5-10.5C7.7 11.3 11.3 7.7 12 1.5Z"/></symbol>
     <symbol id="d-sparkle" viewBox="0 0 24 24"><path d="M4 12h6M14 12h6M12 4v6M12 14v6M6.5 6.5l3 3M14.5 14.5l3 3M17.5 6.5l-3 3M9.5 14.5l-3 3"/></symbol>
     <symbol id="d-squiggle" viewBox="0 0 60 20"><path d="M2 13c6-12 9 8 15-2s9 9 15-1 9 8 15-2 8 6 11 1"/></symbol>
@@ -36,29 +34,23 @@
     <symbol id="d-underline" viewBox="0 0 120 16"><path d="M3 10c25-8 55-9 86-4 10 2 18 4 28 2M20 14c24-5 48-5 70-1"/></symbol>
     <symbol id="d-cassette" viewBox="0 0 32 20"><rect x="2" y="2" width="28" height="16" rx="2"/><circle cx="11" cy="10" r="3"/><circle cx="21" cy="10" r="3"/><path d="M6 18v-4M26 18v-4"/></symbol>
   </svg>
-
   <div class="grain" aria-hidden="true"></div>
+  <div class="page-wipe" aria-hidden="true"><span></span><span></span><span></span></div>
   <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
-  <div class="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div>
-
-  <!-- ============ navigation ============ -->
+  <div class="cursor-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1.5c.8 6.4 4.1 9.7 10.5 10.5-6.4.8-9.7 4.1-10.5 10.5C11.2 16.1 7.9 12.8 1.5 12 7.9 11.2 11.2 7.9 12 1.5Z"/></svg><span class="cursor-label"></span></div>
   <header class="nav" id="nav">
-    <a class="brand" href="#home" aria-label="Avni Goel, back to top">
+    <a class="brand" href="index.html" aria-label="Avni Goel, back to home">
       <span class="brand-mark">A<span class="brand-star">✦</span></span>
       <span class="brand-text"><strong>Avni Goel</strong><small>b.tech cse–ai · writer</small></span>
     </a>
-
     <nav class="nav-links" aria-label="Primary">
-      <a href="#home" class="nav-link is-active">Home</a>
-      <a href="#about" class="nav-link">About</a>
-      <a href="#story" class="nav-link">Story</a>
-      <a href="#projects" class="nav-link">Projects</a>
-      <a href="#experience" class="nav-link">Experience</a>
-      <a href="#writing" class="nav-link">Writing</a>
-      <a href="#contact" class="nav-link">Contact</a>
+      <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+      <a href="about.html" class="nav-link" data-page="about.html">About</a>
+      <a href="projects.html" class="nav-link" data-page="projects.html">Projects</a>
+      <a href="experience.html" class="nav-link" data-page="experience.html">Experience</a>
+      <a href="writing.html" class="nav-link" data-page="writing.html">Writing</a>
+      <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
     </nav>
-
     <div class="nav-actions">
       <button class="sound-btn" id="soundBtn" aria-label="Mute sounds" title="Toggle sounds">
         <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -72,27 +64,25 @@
         <span class="t-icon moon" aria-hidden="true">☾</span>
         <span class="t-thumb" aria-hidden="true"></span>
       </button>
-      <a href="resume.html" target="_blank" rel="noopener" class="pill-btn nav-cta magnetic">Résumé <span aria-hidden="true">↗</span></a>
+      <a href="resume.html" class="pill-btn nav-cta magnetic">Résumé <span aria-hidden="true">↗</span></a>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
     </div>
   </header>
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <nav aria-label="Mobile">
-      <a href="#home"><span>01</span> Home</a>
-      <a href="#about"><span>02</span> About</a>
-      <a href="#story"><span>03</span> The story</a>
-      <a href="#projects"><span>04</span> Projects</a>
-      <a href="#experience"><span>05</span> Experience</a>
-      <a href="#writing"><span>06</span> Writing</a>
-      <a href="#contact"><span>07</span> Contact</a>
+      <a href="index.html" data-page="index.html"><span>01</span> Home</a>
+      <a href="about.html" data-page="about.html"><span>02</span> About</a>
+      <a href="projects.html" data-page="projects.html"><span>03</span> Projects</a>
+      <a href="experience.html" data-page="experience.html"><span>04</span> Experience</a>
+      <a href="writing.html" data-page="writing.html"><span>05</span> Writing</a>
+      <a href="resume.html" data-page="resume.html"><span>06</span> Résumé</a>
+      <a href="contact.html" data-page="contact.html"><span>07</span> Contact</a>
     </nav>
     <div class="mobile-menu-foot">✦ words, wires & wonder</div>
   </div>
-
-  <main id="main">
-    <!-- ============ hero ============ -->
-    <section class="hero section-dark" id="home">
+  <main id="main" class="page-main">
+<section class="hero section-dark" id="home">
       <div class="hero-doodles" aria-hidden="true">
         <svg class="doodle d1"><use href="#d-star"/></svg>
         <svg class="doodle d2"><use href="#d-sparkle"/></svg>
@@ -112,7 +102,7 @@
 
       <div class="hero-inner">
         <div class="hero-top">
-          <span class="eyebrow"><i>✦</i> B.TECH CSE–AI · PORTFOLIO / 2026</span>
+          <span class="eyebrow"><i>✦</i> 18 · B.TECH CSE–AI ·'26 - '30</span>
           <span class="hero-handle">WRITING AS @KARUTOKI</span>
         </div>
 
@@ -124,8 +114,18 @@
             <p class="hero-lede">A first-year <em>CSE–AI</em> student who writes the things she can't quite say out loud.</p>
             <div class="typed-line"><span class="typed-label">currently</span> <span class="typed" id="typed">writing poems</span><span class="caret" aria-hidden="true"></span></div>
             <div class="hero-buttons">
-              <a href="https://karutoki-blogs.vercel.app/" target="_blank" rel="noopener" class="solid-btn magnetic">Explore my words <span class="btn-arrow" aria-hidden="true">↗</span></a>
-              <a href="#contact" class="ghost-btn magnetic">Let's talk <span aria-hidden="true">✦</span></a>
+              <a href="projects.html" class="solid-btn magnetic">Explore my projects <span class="btn-arrow" aria-hidden="true">↗</span></a>
+              <a href="resume.html" class="ghost-btn magnetic">Résumé <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-socials">
+              <span class="hero-socials-label">find me on</span>
+              <a class="hsoc" href="https://x.com/avnikarutoki" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+              <a class="hsoc" href="https://www.linkedin.com/in/avni-karutoki" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10v7M7.5 7.4v.1M11 17v-4a2.2 2.2 0 0 1 4.4 0v4M11 10v7"/></svg></a>
+              <a class="hsoc" href="https://github.com/avni-karutoki" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20c-4.5 1.4-4.5-2-6.3-2.5M15 21v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6a4.7 4.7 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2S17 2.6 15.5 3.6a9.3 9.3 0 0 0-6 0C8 2.6 6.7 2.9 6.7 2.9a4.3 4.3 0 0 0-.1 3.2A4.7 4.7 0 0 0 5.3 9.3c0 4.7 2.8 5.7 5.5 6a3 3 0 0 0-.8 2.3V21"/></svg></a>
+              <a class="hsoc" href="https://codolio.com/profile/karutoki" target="_blank" rel="noopener" aria-label="Codolio" title="Codolio"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1.4 1.7 5.6 1.7 7 0M9 9.5h.01M15 9.5h.01"/></svg></a>
+              <a class="hsoc" href="https://medium.com/@goelavni01" target="_blank" rel="noopener" aria-label="Medium" title="Medium"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="12" r="4.2"/><ellipse cx="16.6" cy="12" rx="2.2" ry="4"/><path d="M21 8.5c-.5 2-.5 5 0 7"/></svg></a>
+              <a class="hsoc" href="https://substack.com/@karutoki" target="_blank" rel="noopener" aria-label="Substack" title="Substack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14l8 5 8-5"/></svg></a>
+              <a class="hsoc" href="mailto:goelavni01@gmail.com" target="_blank" rel="noopener" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg></a>
             </div>
           </div>
 
@@ -143,388 +143,220 @@
 
         <div class="hero-bottom">
           <div class="avail"><span class="pulse"></span> open to conversations & collaborations</div>
-          <a href="#about" class="scroll-cue"><span>scroll to wander</span><i aria-hidden="true">↓</i></a>
+          <a href="about.html" class="scroll-cue"><span>scroll to wander</span><i aria-hidden="true">↓</i></a>
         </div>
       </div>
     </section>
 
-    <!-- ============ marquee ============ -->
-    <div class="marquee-band" aria-label="Poems, blogs, midnight talks, code and doodles">
-      <div class="marquee-track">
-        <span>POEMS <i>✦</i> BLOGS <i>✦</i> MIDNIGHT TALKS <i>✦</i> CSE–AI <i>✦</i> DOODLES <i>✦</i> LATE NIGHT IDEAS <i>✦</i>&nbsp;</span>
-        <span aria-hidden="true">POEMS <i>✦</i> BLOGS <i>✦</i> MIDNIGHT TALKS <i>✦</i> CSE–AI <i>✦</i> DOODLES <i>✦</i> LATE NIGHT IDEAS <i>✦</i>&nbsp;</span>
-      </div>
-    </div>
-
-    <!-- ============ about ============ -->
-    <section class="section about" id="about">
-      <div class="section-doodles" aria-hidden="true">
-        <svg class="doodle a-d1"><use href="#d-squiggle"/></svg>
-        <svg class="doodle a-d2"><use href="#d-star"/></svg>
-        <svg class="doodle a-d3"><use href="#d-heart"/></svg>
-      </div>
+    <!-- ============ explore the pages ============ -->
+    <section class="section highlights" id="explore">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <span class="kicker">01 / ABOUT AVNI</span>
-          <h2>Building, learning, <em>becoming</em></h2>
-          <span class="head-script">the B.Tech version of me <svg class="inline-doodle"><use href="#d-arrow"/></svg></span>
+          <span class="kicker">✦ START HERE</span>
+          <h2>Pick a <em>door</em></h2>
+          <span class="head-script">each page is a different side of the same story</span>
+        </div>
+        <div class="highlight-grid">
+          <a class="highlight-card tilt" href="about.html" data-reveal>
+            <span class="hl-num">01</span><h3>About</h3>
+            <p>The B.Tech version of me — chapters, process, and the tools I'm learning with.</p>
+            <span class="hl-go">Open <i aria-hidden="true">↗</i></span>
+          </a>
+          <a class="highlight-card tilt" href="projects.html" data-reveal style="--d:1">
+            <span class="hl-num">02</span><h3>Projects</h3>
+            <p>Things I've actually shipped — live sites, this portfolio, and what's next.</p>
+            <span class="hl-go">Open <i aria-hidden="true">↗</i></span>
+          </a>
+          <a class="highlight-card tilt" href="experience.html" data-reveal style="--d:2">
+            <span class="hl-num">03</span><h3>Experience</h3>
+            <p>Roles, rooms and late nights — where I've been showing up so far.</p>
+            <span class="hl-go">Open <i aria-hidden="true">↗</i></span>
+          </a>
+          <a class="highlight-card hl-writing tilt" href="writing.html" data-reveal style="--d:3">
+            <span class="hl-num">04</span><h3>Writing — Karutoki</h3>
+            <p>The creative side: poems, blogs and midnight talks, kept in their own home.</p>
+            <span class="hl-go">Open <i aria-hidden="true">↗</i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ featured project ============ -->
+    <section class="section section-dark featured" id="featured">
+      <div class="wrap">
+        <div class="section-head head-split" data-reveal>
+          <div>
+            <span class="kicker">✦ FEATURED PROJECT</span>
+            <h2>The project <em>shelf</em></h2>
+            <span class="head-script">weekends spent building against the clock</span>
+          </div>
+          <a href="projects.html" class="text-link magnetic">All projects <span aria-hidden="true">↗</span></a>
         </div>
 
-        <div class="about-grid">
-          <div class="about-copy" data-reveal>
-            <p class="lead">Hi, I'm Avni Goel — a first-year <strong>B.Tech CSE–AI</strong> student learning to build things that work.</p>
-            <p>This is my professional corner of the internet: a place to collect the projects I'm shipping, the skills I'm picking up, and the journey as it happens. I care about writing clean code, asking better questions, and making things that are useful <em>and</em> thoughtful.</p>
-            <p>I write too — under the name <strong>Karutoki</strong>, a separate, softer side of me where poems, blogs and midnight talks live. That world has its own home at <a href="https://karutoki-blogs.vercel.app/" target="_blank" rel="noopener" class="about-blog-link">karutoki-blogs.vercel.app ↗</a>.</p>
-            <div class="stat-row">
-              <div class="stat"><b data-count="1">1</b><span>first year, B.Tech</span></div>
-              <div class="stat"><b data-count="4">4</b><span>projects on this site</span></div>
-              <div class="stat"><b data-count="8">8</b><span>writings published</span></div>
-              <div class="stat"><b data-count="99">∞</b><span>things still learning</span></div>
+        <div class="shelf-wrap" data-reveal>
+          <div class="shelf" data-drag-scroll data-cursor-label="Drag" tabindex="0" aria-label="Project shelf — drag or scroll sideways">
+          <article class="shelf-card">
+            <div class="shelf-art pa-one"><svg aria-hidden="true"><use href="#d-book"/></svg><span class="pa-letter">K</span><span class="shelf-status">LIVE · 2026</span></div>
+            <div class="shelf-body">
+              <span class="shelf-num">01</span>
+              <h3>Karutoki Blogs</h3>
+              <p>A little home for poems, blogs and midnight talks — six reader-chosen themes, a searchable archive and a quiet newsletter.</p>
+              <div class="project-stack"><span>Next.js</span><span>Vercel</span><span>Custom themes</span></div>
+              <div class="shelf-links"><a href="https://karutoki-blogs.vercel.app/" target="_blank" rel="noopener">Live <i aria-hidden="true">↗</i></a><a href="writing.html">Writing page <i aria-hidden="true">↗</i></a></div>
+            </div>
+          </article>
+          <article class="shelf-card">
+            <div class="shelf-art pa-two"><svg aria-hidden="true"><use href="#d-code"/></svg><span class="pa-letter">A</span><span class="shelf-status">LIVE · 2026</span></div>
+            <div class="shelf-body">
+              <span class="shelf-num">02</span>
+              <h3>This portfolio</h3>
+              <p>A burgundy, doodle-filled multi-page portfolio with dark/light themes, animated page transitions and a printable résumé page.</p>
+              <div class="project-stack"><span>HTML</span><span>CSS</span><span>Vanilla JS</span></div>
+              <div class="shelf-links"><a href="index.html">View <i aria-hidden="true">↗</i></a><a href="https://github.com/avni-karutoki/portfolio" target="_blank" rel="noopener">Code <i aria-hidden="true">↗</i></a></div>
+            </div>
+          </article>
+          <article class="shelf-card">
+            <div class="shelf-art pa-three"><svg aria-hidden="true"><use href="#d-orbit"/></svg><span class="pa-letter">AI</span><span class="shelf-status">IN PROGRESS</span></div>
+            <div class="shelf-body">
+              <span class="shelf-num">03</span>
+              <h3>Lab notes</h3>
+              <p>Small experiments from CSE–AI — models, prompts, and the things that didn't work (yet). Published when they're honest.</p>
+              <div class="project-stack"><span>Python</span><span>NumPy</span><span>Jupyter</span></div>
+              <div class="shelf-links"><span class="shelf-soon">Coming soon ✦</span></div>
+            </div>
+          </article>
+          <article class="shelf-card">
+            <div class="shelf-art pa-four"><svg aria-hidden="true"><use href="#d-plane"/></svg><span class="pa-letter"></span><span class="shelf-status">NEXT SLOT</span></div>
+            <div class="shelf-body">
+              <span class="shelf-num">04</span>
+              <h3>Something is coming</h3>
+              <p>This spot is on purpose. Whatever gets built next weekend goes here first.</p>
+              <div class="project-stack"><span>Next weekend</span><span>Coffee fuelled</span></div>
+              <div class="shelf-links"><a href="https://github.com/avni-karutoki" target="_blank" rel="noopener">Follow on GitHub <i aria-hidden="true">↗</i></a></div>
+            </div>
+          </article>
+          </div>
+          <div class="shelf-controls">
+            <span class="shelf-hint"><svg aria-hidden="true"><use href="#d-arrow"/></svg> grab &amp; drag</span>
+            <div class="shelf-progress" aria-hidden="true"><span data-shelf-progress></span></div>
+            <div class="shelf-arrows">
+              <button type="button" class="slide-arrow" data-shelf-prev aria-label="Scroll shelf back">←</button>
+              <button type="button" class="slide-arrow" data-shelf-next aria-label="Scroll shelf forward">→</button>
             </div>
           </div>
-
-          <div class="about-note" data-reveal style="--d:2">
-            <div class="note-tape" aria-hidden="true"></div>
-            <div class="note-title">currently · this semester <span>✦</span></div>
-            <ul class="note-list">
-              <li><span>focusing on</span><b>CSE–AI core subjects &amp; maths</b></li>
-              <li><span>building</span><b>small web projects and honest notes</b></li>
-              <li><span>learning</span><b>Python, C, Git &amp; how systems think</b></li>
-              <li><span>open to</span><b>collabs, hackathons &amp; good conversations</b></li>
-            </ul>
-            <p class="note-foot">"same girl, new chapters." <svg class="inline-doodle"><use href="#d-underline"/></svg></p>
-          </div>
         </div>
-      </div>
     </section>
 
-    <!-- ============ the story so far (ziddi.pro-inspired scroll chapters) ============ -->
-    <section class="section story" id="story">
-      <div class="story-bg-word" aria-hidden="true">chapters</div>
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <span class="kicker">02 / THE STORY SO FAR</span>
-          <h2>Same girl, <em>new chapters</em></h2>
-          <span class="head-script">a very short version of a very long story</span>
-        </div>
-
-        <div class="story-bar" data-reveal>
-          <span class="story-path">PAST <i>→</i> PRESENT <i>→</i> WHATEVER'S NEXT</span>
-          <nav class="story-tabs" aria-label="Jump to a chapter">
-            <a href="#ch-1">01</a><a href="#ch-2">02</a><a href="#ch-3">03</a><a href="#ch-4">04</a><a href="#ch-5">05</a>
-          </nav>
-          <span class="story-scroll">keep scrolling <i>↓</i></span>
-        </div>
-
-        <div class="timeline">
-          <article class="tl-item" id="ch-1" data-reveal>
-            <div class="tl-side"><span class="tl-era">CHAPTER 01 / ONCE</span><span class="tl-line" aria-hidden="true"></span></div>
-            <div class="tl-main"><span class="tl-big" aria-hidden="true">01</span><h3>A girl with <em>a notebook</em></h3><p>Too many thoughts, a pen that never ran out, and a habit of turning ordinary days into lines worth keeping.</p><span class="tl-tag">the beginning</span></div>
-          </article>
-          <article class="tl-item" id="ch-2" data-reveal>
-            <div class="tl-side"><span class="tl-era">CHAPTER 02 / THEN</span><span class="tl-line" aria-hidden="true"></span></div>
-            <div class="tl-main"><span class="tl-big" aria-hidden="true">02</span><h3>The years that <em>changed things</em></h3><p>Exams, farewells, and the slow realisation that I could be more than one thing at once. Those years taught me more than I expected.</p><span class="tl-tag">school &amp; JEE</span></div>
-          </article>
-          <article class="tl-item" id="ch-3" data-reveal>
-            <div class="tl-side"><span class="tl-era">CHAPTER 03 / NOW</span><span class="tl-line" aria-hidden="true"></span></div>
-            <div class="tl-main"><span class="tl-big" aria-hidden="true">03</span><h3>First year, <em>B.Tech CSE–AI</em></h3><p>New rooms, new people, new questions. Learning how systems think while still asking how words feel.</p><span class="tl-tag">college, year one</span></div>
-          </article>
-          <article class="tl-item" id="ch-4" data-reveal>
-            <div class="tl-side"><span class="tl-era">CHAPTER 04 / ONLINE</span><span class="tl-line" aria-hidden="true"></span></div>
-            <div class="tl-main"><span class="tl-big" aria-hidden="true">04</span><h3>Found my <em>people online</em></h3><p>Posted one thought, found a corner of the internet that felt like home — and that corner became my writing side, Karutoki.</p><span class="tl-tag">the internet</span></div>
-          </article>
-          <article class="tl-item" id="ch-5" data-reveal>
-            <div class="tl-side"><span class="tl-era">CHAPTER 05 / RIGHT NOW</span><span class="tl-line" aria-hidden="true"></span></div>
-            <div class="tl-main"><span class="tl-big" aria-hidden="true">05</span><h3>Still <em>writing it</em></h3><p>Writing when the house is asleep, building when the ideas are loud, and saying yes before feeling completely ready.</p><span class="tl-tag">this very moment</span></div>
-          </article>
-        </div>
-        <div class="story-end" data-reveal><span>to be continued</span><svg aria-hidden="true"><use href="#d-star"/></svg><span>✦</span></div>
-      </div>
-    </section>
-
-    <!-- ============ what i do ============ -->
-    <section class="section section-dark work" id="work">
+<!-- BEGIN GENERATED GITHUB GRID -->
+    <!-- ============ github proof of work ============ -->
+    <section class="section github-proof" id="github">
       <div class="wrap">
         <div class="section-head head-split" data-reveal>
           <div>
-            <span class="kicker">03 / WHAT I DO</span>
-            <h2>Many hats, <em>one curious head</em></h2>
+            <span class="kicker">✦ PROOF OF WORK</span>
+            <h2>GitHub <em>grid</em></h2>
+            <span class="head-script">338 contributions in the last year</span>
           </div>
-          <p class="head-aside">I like making things that are useful <em>and</em> a little bit beautiful. Here's the short version.</p>
+          <a href="https://github.com/avni-karutoki" target="_blank" rel="noopener" class="text-link magnetic">@avni-karutoki <span aria-hidden="true">↗</span></a>
         </div>
 
-        <div class="work-grid">
-          <article class="work-card tilt" data-reveal style="--d:0">
-            <span class="work-num">01</span>
-            <div class="work-icon"><svg><use href="#d-pen"/></svg></div>
-            <h3>Writing</h3>
-            <p>My writing side, Karutoki: poems, blogs and midnight talks for the thoughts that don't fit anywhere else.</p>
-            <span class="work-tags">WORDS · STORIES · POETRY</span>
-          </article>
-          <article class="work-card tilt" data-reveal style="--d:1">
-            <span class="work-num">02</span>
-            <div class="work-icon"><svg><use href="#d-code"/></svg></div>
-            <h3>Creative tech</h3>
-            <p>A first-year CSE–AI student building small, real things and learning in public.</p>
-            <span class="work-tags">PYTHON · WEB · AI BASICS</span>
-          </article>
-          <article class="work-card tilt" data-reveal style="--d:2">
-            <span class="work-num">03</span>
-            <div class="work-icon"><svg><use href="#d-flower"/></svg></div>
-            <h3>Design eye</h3>
-            <p>Layouts, palettes and tiny details. I care about how things look and how they feel.</p>
-            <span class="work-tags">LAYOUT · COLOUR · TYPE</span>
-          </article>
-          <article class="work-card tilt" data-reveal style="--d:3">
-            <span class="work-num">04</span>
-            <div class="work-icon"><svg><use href="#d-bulb"/></svg></div>
-            <h3>Curiosity</h3>
-            <p>Hackathons, random side quests, and saying yes before I feel completely ready.</p>
-            <span class="work-tags">EXPLORE · BUILD · REPEAT</span>
-          </article>
+        <div class="gh-card" data-reveal>
+          <div class="gh-scroll">
+            <div class="gh-months" aria-hidden="true"><span class="gh-month">Dec</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Jan</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Feb</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Mar</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Apr</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">May</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Jun</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Jul</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Aug</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Sep</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Oct</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Nov</span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month"></span><span class="gh-month">Dec</span><span class="gh-month"></span></div>
+            <div class="gh-grid"><div class="gh-week"><span class="gh-cell l0" title="No contributions on December 14th." aria-label="No contributions on December 14th."></span><span class="gh-cell l0" title="No contributions on December 15th." aria-label="No contributions on December 15th."></span><span class="gh-cell l0" title="No contributions on December 16th." aria-label="No contributions on December 16th."></span><span class="gh-cell l0" title="No contributions on December 17th." aria-label="No contributions on December 17th."></span><span class="gh-cell l0" title="No contributions on December 18th." aria-label="No contributions on December 18th."></span><span class="gh-cell l0" title="No contributions on December 19th." aria-label="No contributions on December 19th."></span><span class="gh-cell l0" title="No contributions on December 20th." aria-label="No contributions on December 20th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on December 21st." aria-label="No contributions on December 21st."></span><span class="gh-cell l0" title="No contributions on December 22nd." aria-label="No contributions on December 22nd."></span><span class="gh-cell l0" title="No contributions on December 23rd." aria-label="No contributions on December 23rd."></span><span class="gh-cell l0" title="No contributions on December 24th." aria-label="No contributions on December 24th."></span><span class="gh-cell l0" title="No contributions on December 25th." aria-label="No contributions on December 25th."></span><span class="gh-cell l0" title="No contributions on December 26th." aria-label="No contributions on December 26th."></span><span class="gh-cell l0" title="No contributions on December 27th." aria-label="No contributions on December 27th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on December 28th." aria-label="No contributions on December 28th."></span><span class="gh-cell l0" title="No contributions on December 29th." aria-label="No contributions on December 29th."></span><span class="gh-cell l0" title="No contributions on December 30th." aria-label="No contributions on December 30th."></span><span class="gh-cell l0" title="No contributions on December 31st." aria-label="No contributions on December 31st."></span><span class="gh-cell l0" title="No contributions on January 1st." aria-label="No contributions on January 1st."></span><span class="gh-cell l0" title="No contributions on January 2nd." aria-label="No contributions on January 2nd."></span><span class="gh-cell l0" title="No contributions on January 3rd." aria-label="No contributions on January 3rd."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on January 4th." aria-label="No contributions on January 4th."></span><span class="gh-cell l0" title="No contributions on January 5th." aria-label="No contributions on January 5th."></span><span class="gh-cell l0" title="No contributions on January 6th." aria-label="No contributions on January 6th."></span><span class="gh-cell l0" title="No contributions on January 7th." aria-label="No contributions on January 7th."></span><span class="gh-cell l0" title="No contributions on January 8th." aria-label="No contributions on January 8th."></span><span class="gh-cell l0" title="No contributions on January 9th." aria-label="No contributions on January 9th."></span><span class="gh-cell l0" title="No contributions on January 10th." aria-label="No contributions on January 10th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on January 11th." aria-label="No contributions on January 11th."></span><span class="gh-cell l0" title="No contributions on January 12th." aria-label="No contributions on January 12th."></span><span class="gh-cell l0" title="No contributions on January 13th." aria-label="No contributions on January 13th."></span><span class="gh-cell l0" title="No contributions on January 14th." aria-label="No contributions on January 14th."></span><span class="gh-cell l0" title="No contributions on January 15th." aria-label="No contributions on January 15th."></span><span class="gh-cell l0" title="No contributions on January 16th." aria-label="No contributions on January 16th."></span><span class="gh-cell l0" title="No contributions on January 17th." aria-label="No contributions on January 17th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on January 18th." aria-label="No contributions on January 18th."></span><span class="gh-cell l0" title="No contributions on January 19th." aria-label="No contributions on January 19th."></span><span class="gh-cell l0" title="No contributions on January 20th." aria-label="No contributions on January 20th."></span><span class="gh-cell l0" title="No contributions on January 21st." aria-label="No contributions on January 21st."></span><span class="gh-cell l0" title="No contributions on January 22nd." aria-label="No contributions on January 22nd."></span><span class="gh-cell l0" title="No contributions on January 23rd." aria-label="No contributions on January 23rd."></span><span class="gh-cell l0" title="No contributions on January 24th." aria-label="No contributions on January 24th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on January 25th." aria-label="No contributions on January 25th."></span><span class="gh-cell l0" title="No contributions on January 26th." aria-label="No contributions on January 26th."></span><span class="gh-cell l0" title="No contributions on January 27th." aria-label="No contributions on January 27th."></span><span class="gh-cell l0" title="No contributions on January 28th." aria-label="No contributions on January 28th."></span><span class="gh-cell l0" title="No contributions on January 29th." aria-label="No contributions on January 29th."></span><span class="gh-cell l0" title="No contributions on January 30th." aria-label="No contributions on January 30th."></span><span class="gh-cell l0" title="No contributions on January 31st." aria-label="No contributions on January 31st."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on February 1st." aria-label="No contributions on February 1st."></span><span class="gh-cell l0" title="No contributions on February 2nd." aria-label="No contributions on February 2nd."></span><span class="gh-cell l0" title="No contributions on February 3rd." aria-label="No contributions on February 3rd."></span><span class="gh-cell l0" title="No contributions on February 4th." aria-label="No contributions on February 4th."></span><span class="gh-cell l0" title="No contributions on February 5th." aria-label="No contributions on February 5th."></span><span class="gh-cell l0" title="No contributions on February 6th." aria-label="No contributions on February 6th."></span><span class="gh-cell l0" title="No contributions on February 7th." aria-label="No contributions on February 7th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on February 8th." aria-label="No contributions on February 8th."></span><span class="gh-cell l0" title="No contributions on February 9th." aria-label="No contributions on February 9th."></span><span class="gh-cell l0" title="No contributions on February 10th." aria-label="No contributions on February 10th."></span><span class="gh-cell l0" title="No contributions on February 11th." aria-label="No contributions on February 11th."></span><span class="gh-cell l0" title="No contributions on February 12th." aria-label="No contributions on February 12th."></span><span class="gh-cell l0" title="No contributions on February 13th." aria-label="No contributions on February 13th."></span><span class="gh-cell l0" title="No contributions on February 14th." aria-label="No contributions on February 14th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on February 15th." aria-label="No contributions on February 15th."></span><span class="gh-cell l0" title="No contributions on February 16th." aria-label="No contributions on February 16th."></span><span class="gh-cell l0" title="No contributions on February 17th." aria-label="No contributions on February 17th."></span><span class="gh-cell l0" title="No contributions on February 18th." aria-label="No contributions on February 18th."></span><span class="gh-cell l0" title="No contributions on February 19th." aria-label="No contributions on February 19th."></span><span class="gh-cell l0" title="No contributions on February 20th." aria-label="No contributions on February 20th."></span><span class="gh-cell l0" title="No contributions on February 21st." aria-label="No contributions on February 21st."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on February 22nd." aria-label="No contributions on February 22nd."></span><span class="gh-cell l0" title="No contributions on February 23rd." aria-label="No contributions on February 23rd."></span><span class="gh-cell l0" title="No contributions on February 24th." aria-label="No contributions on February 24th."></span><span class="gh-cell l0" title="No contributions on February 25th." aria-label="No contributions on February 25th."></span><span class="gh-cell l0" title="No contributions on February 26th." aria-label="No contributions on February 26th."></span><span class="gh-cell l0" title="No contributions on February 27th." aria-label="No contributions on February 27th."></span><span class="gh-cell l0" title="No contributions on February 28th." aria-label="No contributions on February 28th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on March 1st." aria-label="No contributions on March 1st."></span><span class="gh-cell l0" title="No contributions on March 2nd." aria-label="No contributions on March 2nd."></span><span class="gh-cell l0" title="No contributions on March 3rd." aria-label="No contributions on March 3rd."></span><span class="gh-cell l0" title="No contributions on March 4th." aria-label="No contributions on March 4th."></span><span class="gh-cell l0" title="No contributions on March 5th." aria-label="No contributions on March 5th."></span><span class="gh-cell l0" title="No contributions on March 6th." aria-label="No contributions on March 6th."></span><span class="gh-cell l0" title="No contributions on March 7th." aria-label="No contributions on March 7th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on March 8th." aria-label="No contributions on March 8th."></span><span class="gh-cell l0" title="No contributions on March 9th." aria-label="No contributions on March 9th."></span><span class="gh-cell l0" title="No contributions on March 10th." aria-label="No contributions on March 10th."></span><span class="gh-cell l0" title="No contributions on March 11th." aria-label="No contributions on March 11th."></span><span class="gh-cell l0" title="No contributions on March 12th." aria-label="No contributions on March 12th."></span><span class="gh-cell l0" title="No contributions on March 13th." aria-label="No contributions on March 13th."></span><span class="gh-cell l0" title="No contributions on March 14th." aria-label="No contributions on March 14th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on March 15th." aria-label="No contributions on March 15th."></span><span class="gh-cell l0" title="No contributions on March 16th." aria-label="No contributions on March 16th."></span><span class="gh-cell l0" title="No contributions on March 17th." aria-label="No contributions on March 17th."></span><span class="gh-cell l0" title="No contributions on March 18th." aria-label="No contributions on March 18th."></span><span class="gh-cell l0" title="No contributions on March 19th." aria-label="No contributions on March 19th."></span><span class="gh-cell l0" title="No contributions on March 20th." aria-label="No contributions on March 20th."></span><span class="gh-cell l0" title="No contributions on March 21st." aria-label="No contributions on March 21st."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on March 22nd." aria-label="No contributions on March 22nd."></span><span class="gh-cell l0" title="No contributions on March 23rd." aria-label="No contributions on March 23rd."></span><span class="gh-cell l0" title="No contributions on March 24th." aria-label="No contributions on March 24th."></span><span class="gh-cell l0" title="No contributions on March 25th." aria-label="No contributions on March 25th."></span><span class="gh-cell l0" title="No contributions on March 26th." aria-label="No contributions on March 26th."></span><span class="gh-cell l0" title="No contributions on March 27th." aria-label="No contributions on March 27th."></span><span class="gh-cell l0" title="No contributions on March 28th." aria-label="No contributions on March 28th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on March 29th." aria-label="No contributions on March 29th."></span><span class="gh-cell l0" title="No contributions on March 30th." aria-label="No contributions on March 30th."></span><span class="gh-cell l0" title="No contributions on March 31st." aria-label="No contributions on March 31st."></span><span class="gh-cell l0" title="No contributions on April 1st." aria-label="No contributions on April 1st."></span><span class="gh-cell l0" title="No contributions on April 2nd." aria-label="No contributions on April 2nd."></span><span class="gh-cell l0" title="No contributions on April 3rd." aria-label="No contributions on April 3rd."></span><span class="gh-cell l0" title="No contributions on April 4th." aria-label="No contributions on April 4th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on April 5th." aria-label="No contributions on April 5th."></span><span class="gh-cell l0" title="No contributions on April 6th." aria-label="No contributions on April 6th."></span><span class="gh-cell l0" title="No contributions on April 7th." aria-label="No contributions on April 7th."></span><span class="gh-cell l0" title="No contributions on April 8th." aria-label="No contributions on April 8th."></span><span class="gh-cell l0" title="No contributions on April 9th." aria-label="No contributions on April 9th."></span><span class="gh-cell l0" title="No contributions on April 10th." aria-label="No contributions on April 10th."></span><span class="gh-cell l0" title="No contributions on April 11th." aria-label="No contributions on April 11th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on April 12th." aria-label="No contributions on April 12th."></span><span class="gh-cell l0" title="No contributions on April 13th." aria-label="No contributions on April 13th."></span><span class="gh-cell l0" title="No contributions on April 14th." aria-label="No contributions on April 14th."></span><span class="gh-cell l0" title="No contributions on April 15th." aria-label="No contributions on April 15th."></span><span class="gh-cell l0" title="No contributions on April 16th." aria-label="No contributions on April 16th."></span><span class="gh-cell l0" title="No contributions on April 17th." aria-label="No contributions on April 17th."></span><span class="gh-cell l0" title="No contributions on April 18th." aria-label="No contributions on April 18th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on April 19th." aria-label="No contributions on April 19th."></span><span class="gh-cell l0" title="No contributions on April 20th." aria-label="No contributions on April 20th."></span><span class="gh-cell l0" title="No contributions on April 21st." aria-label="No contributions on April 21st."></span><span class="gh-cell l0" title="No contributions on April 22nd." aria-label="No contributions on April 22nd."></span><span class="gh-cell l0" title="No contributions on April 23rd." aria-label="No contributions on April 23rd."></span><span class="gh-cell l0" title="No contributions on April 24th." aria-label="No contributions on April 24th."></span><span class="gh-cell l0" title="No contributions on April 25th." aria-label="No contributions on April 25th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on April 26th." aria-label="No contributions on April 26th."></span><span class="gh-cell l0" title="No contributions on April 27th." aria-label="No contributions on April 27th."></span><span class="gh-cell l0" title="No contributions on April 28th." aria-label="No contributions on April 28th."></span><span class="gh-cell l0" title="No contributions on April 29th." aria-label="No contributions on April 29th."></span><span class="gh-cell l0" title="No contributions on April 30th." aria-label="No contributions on April 30th."></span><span class="gh-cell l0" title="No contributions on May 1st." aria-label="No contributions on May 1st."></span><span class="gh-cell l0" title="No contributions on May 2nd." aria-label="No contributions on May 2nd."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on May 3rd." aria-label="No contributions on May 3rd."></span><span class="gh-cell l0" title="No contributions on May 4th." aria-label="No contributions on May 4th."></span><span class="gh-cell l0" title="No contributions on May 5th." aria-label="No contributions on May 5th."></span><span class="gh-cell l0" title="No contributions on May 6th." aria-label="No contributions on May 6th."></span><span class="gh-cell l0" title="No contributions on May 7th." aria-label="No contributions on May 7th."></span><span class="gh-cell l0" title="No contributions on May 8th." aria-label="No contributions on May 8th."></span><span class="gh-cell l0" title="No contributions on May 9th." aria-label="No contributions on May 9th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on May 10th." aria-label="No contributions on May 10th."></span><span class="gh-cell l0" title="No contributions on May 11th." aria-label="No contributions on May 11th."></span><span class="gh-cell l0" title="No contributions on May 12th." aria-label="No contributions on May 12th."></span><span class="gh-cell l0" title="No contributions on May 13th." aria-label="No contributions on May 13th."></span><span class="gh-cell l0" title="No contributions on May 14th." aria-label="No contributions on May 14th."></span><span class="gh-cell l0" title="No contributions on May 15th." aria-label="No contributions on May 15th."></span><span class="gh-cell l0" title="No contributions on May 16th." aria-label="No contributions on May 16th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on May 17th." aria-label="No contributions on May 17th."></span><span class="gh-cell l0" title="No contributions on May 18th." aria-label="No contributions on May 18th."></span><span class="gh-cell l1" title="1 contribution on May 19th." aria-label="1 contribution on May 19th."></span><span class="gh-cell l0" title="No contributions on May 20th." aria-label="No contributions on May 20th."></span><span class="gh-cell l0" title="No contributions on May 21st." aria-label="No contributions on May 21st."></span><span class="gh-cell l1" title="2 contributions on May 22nd." aria-label="2 contributions on May 22nd."></span><span class="gh-cell l2" title="13 contributions on May 23rd." aria-label="13 contributions on May 23rd."></span></div><div class="gh-week"><span class="gh-cell l1" title="4 contributions on May 24th." aria-label="4 contributions on May 24th."></span><span class="gh-cell l1" title="5 contributions on May 25th." aria-label="5 contributions on May 25th."></span><span class="gh-cell l1" title="4 contributions on May 26th." aria-label="4 contributions on May 26th."></span><span class="gh-cell l0" title="No contributions on May 27th." aria-label="No contributions on May 27th."></span><span class="gh-cell l1" title="3 contributions on May 28th." aria-label="3 contributions on May 28th."></span><span class="gh-cell l0" title="No contributions on May 29th." aria-label="No contributions on May 29th."></span><span class="gh-cell l0" title="No contributions on May 30th." aria-label="No contributions on May 30th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on May 31st." aria-label="No contributions on May 31st."></span><span class="gh-cell l0" title="No contributions on June 1st." aria-label="No contributions on June 1st."></span><span class="gh-cell l0" title="No contributions on June 2nd." aria-label="No contributions on June 2nd."></span><span class="gh-cell l0" title="No contributions on June 3rd." aria-label="No contributions on June 3rd."></span><span class="gh-cell l0" title="No contributions on June 4th." aria-label="No contributions on June 4th."></span><span class="gh-cell l0" title="No contributions on June 5th." aria-label="No contributions on June 5th."></span><span class="gh-cell l0" title="No contributions on June 6th." aria-label="No contributions on June 6th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on June 7th." aria-label="No contributions on June 7th."></span><span class="gh-cell l0" title="No contributions on June 8th." aria-label="No contributions on June 8th."></span><span class="gh-cell l0" title="No contributions on June 9th." aria-label="No contributions on June 9th."></span><span class="gh-cell l0" title="No contributions on June 10th." aria-label="No contributions on June 10th."></span><span class="gh-cell l0" title="No contributions on June 11th." aria-label="No contributions on June 11th."></span><span class="gh-cell l0" title="No contributions on June 12th." aria-label="No contributions on June 12th."></span><span class="gh-cell l0" title="No contributions on June 13th." aria-label="No contributions on June 13th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on June 14th." aria-label="No contributions on June 14th."></span><span class="gh-cell l0" title="No contributions on June 15th." aria-label="No contributions on June 15th."></span><span class="gh-cell l0" title="No contributions on June 16th." aria-label="No contributions on June 16th."></span><span class="gh-cell l0" title="No contributions on June 17th." aria-label="No contributions on June 17th."></span><span class="gh-cell l0" title="No contributions on June 18th." aria-label="No contributions on June 18th."></span><span class="gh-cell l0" title="No contributions on June 19th." aria-label="No contributions on June 19th."></span><span class="gh-cell l0" title="No contributions on June 20th." aria-label="No contributions on June 20th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on June 21st." aria-label="No contributions on June 21st."></span><span class="gh-cell l0" title="No contributions on June 22nd." aria-label="No contributions on June 22nd."></span><span class="gh-cell l0" title="No contributions on June 23rd." aria-label="No contributions on June 23rd."></span><span class="gh-cell l0" title="No contributions on June 24th." aria-label="No contributions on June 24th."></span><span class="gh-cell l0" title="No contributions on June 25th." aria-label="No contributions on June 25th."></span><span class="gh-cell l0" title="No contributions on June 26th." aria-label="No contributions on June 26th."></span><span class="gh-cell l0" title="No contributions on June 27th." aria-label="No contributions on June 27th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on June 28th." aria-label="No contributions on June 28th."></span><span class="gh-cell l0" title="No contributions on June 29th." aria-label="No contributions on June 29th."></span><span class="gh-cell l0" title="No contributions on June 30th." aria-label="No contributions on June 30th."></span><span class="gh-cell l0" title="No contributions on July 1st." aria-label="No contributions on July 1st."></span><span class="gh-cell l0" title="No contributions on July 2nd." aria-label="No contributions on July 2nd."></span><span class="gh-cell l0" title="No contributions on July 3rd." aria-label="No contributions on July 3rd."></span><span class="gh-cell l0" title="No contributions on July 4th." aria-label="No contributions on July 4th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on July 5th." aria-label="No contributions on July 5th."></span><span class="gh-cell l0" title="No contributions on July 6th." aria-label="No contributions on July 6th."></span><span class="gh-cell l0" title="No contributions on July 7th." aria-label="No contributions on July 7th."></span><span class="gh-cell l0" title="No contributions on July 8th." aria-label="No contributions on July 8th."></span><span class="gh-cell l0" title="No contributions on July 9th." aria-label="No contributions on July 9th."></span><span class="gh-cell l0" title="No contributions on July 10th." aria-label="No contributions on July 10th."></span><span class="gh-cell l0" title="No contributions on July 11th." aria-label="No contributions on July 11th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on July 12th." aria-label="No contributions on July 12th."></span><span class="gh-cell l0" title="No contributions on July 13th." aria-label="No contributions on July 13th."></span><span class="gh-cell l0" title="No contributions on July 14th." aria-label="No contributions on July 14th."></span><span class="gh-cell l0" title="No contributions on July 15th." aria-label="No contributions on July 15th."></span><span class="gh-cell l0" title="No contributions on July 16th." aria-label="No contributions on July 16th."></span><span class="gh-cell l0" title="No contributions on July 17th." aria-label="No contributions on July 17th."></span><span class="gh-cell l0" title="No contributions on July 18th." aria-label="No contributions on July 18th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on July 19th." aria-label="No contributions on July 19th."></span><span class="gh-cell l0" title="No contributions on July 20th." aria-label="No contributions on July 20th."></span><span class="gh-cell l0" title="No contributions on July 21st." aria-label="No contributions on July 21st."></span><span class="gh-cell l0" title="No contributions on July 22nd." aria-label="No contributions on July 22nd."></span><span class="gh-cell l0" title="No contributions on July 23rd." aria-label="No contributions on July 23rd."></span><span class="gh-cell l0" title="No contributions on July 24th." aria-label="No contributions on July 24th."></span><span class="gh-cell l0" title="No contributions on July 25th." aria-label="No contributions on July 25th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on July 26th." aria-label="No contributions on July 26th."></span><span class="gh-cell l0" title="No contributions on July 27th." aria-label="No contributions on July 27th."></span><span class="gh-cell l0" title="No contributions on July 28th." aria-label="No contributions on July 28th."></span><span class="gh-cell l0" title="No contributions on July 29th." aria-label="No contributions on July 29th."></span><span class="gh-cell l0" title="No contributions on July 30th." aria-label="No contributions on July 30th."></span><span class="gh-cell l0" title="No contributions on July 31st." aria-label="No contributions on July 31st."></span><span class="gh-cell l0" title="No contributions on August 1st." aria-label="No contributions on August 1st."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on August 2nd." aria-label="No contributions on August 2nd."></span><span class="gh-cell l0" title="No contributions on August 3rd." aria-label="No contributions on August 3rd."></span><span class="gh-cell l0" title="No contributions on August 4th." aria-label="No contributions on August 4th."></span><span class="gh-cell l0" title="No contributions on August 5th." aria-label="No contributions on August 5th."></span><span class="gh-cell l0" title="No contributions on August 6th." aria-label="No contributions on August 6th."></span><span class="gh-cell l0" title="No contributions on August 7th." aria-label="No contributions on August 7th."></span><span class="gh-cell l0" title="No contributions on August 8th." aria-label="No contributions on August 8th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on August 9th." aria-label="No contributions on August 9th."></span><span class="gh-cell l0" title="No contributions on August 10th." aria-label="No contributions on August 10th."></span><span class="gh-cell l0" title="No contributions on August 11th." aria-label="No contributions on August 11th."></span><span class="gh-cell l0" title="No contributions on August 12th." aria-label="No contributions on August 12th."></span><span class="gh-cell l0" title="No contributions on August 13th." aria-label="No contributions on August 13th."></span><span class="gh-cell l0" title="No contributions on August 14th." aria-label="No contributions on August 14th."></span><span class="gh-cell l0" title="No contributions on August 15th." aria-label="No contributions on August 15th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on August 16th." aria-label="No contributions on August 16th."></span><span class="gh-cell l0" title="No contributions on August 17th." aria-label="No contributions on August 17th."></span><span class="gh-cell l0" title="No contributions on August 18th." aria-label="No contributions on August 18th."></span><span class="gh-cell l0" title="No contributions on August 19th." aria-label="No contributions on August 19th."></span><span class="gh-cell l1" title="5 contributions on August 20th." aria-label="5 contributions on August 20th."></span><span class="gh-cell l0" title="No contributions on August 21st." aria-label="No contributions on August 21st."></span><span class="gh-cell l0" title="No contributions on August 22nd." aria-label="No contributions on August 22nd."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on August 23rd." aria-label="No contributions on August 23rd."></span><span class="gh-cell l0" title="No contributions on August 24th." aria-label="No contributions on August 24th."></span><span class="gh-cell l0" title="No contributions on August 25th." aria-label="No contributions on August 25th."></span><span class="gh-cell l0" title="No contributions on August 26th." aria-label="No contributions on August 26th."></span><span class="gh-cell l0" title="No contributions on August 27th." aria-label="No contributions on August 27th."></span><span class="gh-cell l1" title="2 contributions on August 28th." aria-label="2 contributions on August 28th."></span><span class="gh-cell l1" title="2 contributions on August 29th." aria-label="2 contributions on August 29th."></span></div><div class="gh-week"><span class="gh-cell l1" title="4 contributions on August 30th." aria-label="4 contributions on August 30th."></span><span class="gh-cell l1" title="1 contribution on August 31st." aria-label="1 contribution on August 31st."></span><span class="gh-cell l1" title="1 contribution on September 1st." aria-label="1 contribution on September 1st."></span><span class="gh-cell l0" title="No contributions on September 2nd." aria-label="No contributions on September 2nd."></span><span class="gh-cell l1" title="1 contribution on September 3rd." aria-label="1 contribution on September 3rd."></span><span class="gh-cell l1" title="1 contribution on September 4th." aria-label="1 contribution on September 4th."></span><span class="gh-cell l0" title="No contributions on September 5th." aria-label="No contributions on September 5th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on September 6th." aria-label="No contributions on September 6th."></span><span class="gh-cell l0" title="No contributions on September 7th." aria-label="No contributions on September 7th."></span><span class="gh-cell l0" title="No contributions on September 8th." aria-label="No contributions on September 8th."></span><span class="gh-cell l0" title="No contributions on September 9th." aria-label="No contributions on September 9th."></span><span class="gh-cell l0" title="No contributions on September 10th." aria-label="No contributions on September 10th."></span><span class="gh-cell l0" title="No contributions on September 11th." aria-label="No contributions on September 11th."></span><span class="gh-cell l1" title="1 contribution on September 12th." aria-label="1 contribution on September 12th."></span></div><div class="gh-week"><span class="gh-cell l1" title="2 contributions on September 13th." aria-label="2 contributions on September 13th."></span><span class="gh-cell l2" title="11 contributions on September 14th." aria-label="11 contributions on September 14th."></span><span class="gh-cell l1" title="7 contributions on September 15th." aria-label="7 contributions on September 15th."></span><span class="gh-cell l3" title="19 contributions on September 16th." aria-label="19 contributions on September 16th."></span><span class="gh-cell l0" title="No contributions on September 17th." aria-label="No contributions on September 17th."></span><span class="gh-cell l1" title="5 contributions on September 18th." aria-label="5 contributions on September 18th."></span><span class="gh-cell l2" title="11 contributions on September 19th." aria-label="11 contributions on September 19th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on September 20th." aria-label="No contributions on September 20th."></span><span class="gh-cell l0" title="No contributions on September 21st." aria-label="No contributions on September 21st."></span><span class="gh-cell l0" title="No contributions on September 22nd." aria-label="No contributions on September 22nd."></span><span class="gh-cell l0" title="No contributions on September 23rd." aria-label="No contributions on September 23rd."></span><span class="gh-cell l0" title="No contributions on September 24th." aria-label="No contributions on September 24th."></span><span class="gh-cell l0" title="No contributions on September 25th." aria-label="No contributions on September 25th."></span><span class="gh-cell l0" title="No contributions on September 26th." aria-label="No contributions on September 26th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on September 27th." aria-label="No contributions on September 27th."></span><span class="gh-cell l2" title="16 contributions on September 28th." aria-label="16 contributions on September 28th."></span><span class="gh-cell l1" title="1 contribution on September 29th." aria-label="1 contribution on September 29th."></span><span class="gh-cell l0" title="No contributions on September 30th." aria-label="No contributions on September 30th."></span><span class="gh-cell l0" title="No contributions on October 1st." aria-label="No contributions on October 1st."></span><span class="gh-cell l0" title="No contributions on October 2nd." aria-label="No contributions on October 2nd."></span><span class="gh-cell l0" title="No contributions on October 3rd." aria-label="No contributions on October 3rd."></span></div><div class="gh-week"><span class="gh-cell l1" title="1 contribution on October 4th." aria-label="1 contribution on October 4th."></span><span class="gh-cell l0" title="No contributions on October 5th." aria-label="No contributions on October 5th."></span><span class="gh-cell l0" title="No contributions on October 6th." aria-label="No contributions on October 6th."></span><span class="gh-cell l0" title="No contributions on October 7th." aria-label="No contributions on October 7th."></span><span class="gh-cell l0" title="No contributions on October 8th." aria-label="No contributions on October 8th."></span><span class="gh-cell l0" title="No contributions on October 9th." aria-label="No contributions on October 9th."></span><span class="gh-cell l0" title="No contributions on October 10th." aria-label="No contributions on October 10th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on October 11th." aria-label="No contributions on October 11th."></span><span class="gh-cell l0" title="No contributions on October 12th." aria-label="No contributions on October 12th."></span><span class="gh-cell l0" title="No contributions on October 13th." aria-label="No contributions on October 13th."></span><span class="gh-cell l0" title="No contributions on October 14th." aria-label="No contributions on October 14th."></span><span class="gh-cell l0" title="No contributions on October 15th." aria-label="No contributions on October 15th."></span><span class="gh-cell l0" title="No contributions on October 16th." aria-label="No contributions on October 16th."></span><span class="gh-cell l0" title="No contributions on October 17th." aria-label="No contributions on October 17th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on October 18th." aria-label="No contributions on October 18th."></span><span class="gh-cell l0" title="No contributions on October 19th." aria-label="No contributions on October 19th."></span><span class="gh-cell l1" title="2 contributions on October 20th." aria-label="2 contributions on October 20th."></span><span class="gh-cell l1" title="5 contributions on October 21st." aria-label="5 contributions on October 21st."></span><span class="gh-cell l1" title="1 contribution on October 22nd." aria-label="1 contribution on October 22nd."></span><span class="gh-cell l1" title="1 contribution on October 23rd." aria-label="1 contribution on October 23rd."></span><span class="gh-cell l3" title="20 contributions on October 24th." aria-label="20 contributions on October 24th."></span></div><div class="gh-week"><span class="gh-cell l4" title="30 contributions on October 25th." aria-label="30 contributions on October 25th."></span><span class="gh-cell l4" title="29 contributions on October 26th." aria-label="29 contributions on October 26th."></span><span class="gh-cell l4" title="32 contributions on October 27th." aria-label="32 contributions on October 27th."></span><span class="gh-cell l1" title="2 contributions on October 28th." aria-label="2 contributions on October 28th."></span><span class="gh-cell l1" title="2 contributions on October 29th." aria-label="2 contributions on October 29th."></span><span class="gh-cell l1" title="4 contributions on October 30th." aria-label="4 contributions on October 30th."></span><span class="gh-cell l3" title="18 contributions on October 31st." aria-label="18 contributions on October 31st."></span></div><div class="gh-week"><span class="gh-cell l2" title="10 contributions on November 1st." aria-label="10 contributions on November 1st."></span><span class="gh-cell l2" title="11 contributions on November 2nd." aria-label="11 contributions on November 2nd."></span><span class="gh-cell l0" title="No contributions on November 3rd." aria-label="No contributions on November 3rd."></span><span class="gh-cell l1" title="2 contributions on November 4th." aria-label="2 contributions on November 4th."></span><span class="gh-cell l1" title="1 contribution on November 5th." aria-label="1 contribution on November 5th."></span><span class="gh-cell l0" title="No contributions on November 6th." aria-label="No contributions on November 6th."></span><span class="gh-cell l0" title="No contributions on November 7th." aria-label="No contributions on November 7th."></span></div><div class="gh-week"><span class="gh-cell l1" title="2 contributions on November 8th." aria-label="2 contributions on November 8th."></span><span class="gh-cell l1" title="2 contributions on November 9th." aria-label="2 contributions on November 9th."></span><span class="gh-cell l0" title="No contributions on November 10th." aria-label="No contributions on November 10th."></span><span class="gh-cell l0" title="No contributions on November 11th." aria-label="No contributions on November 11th."></span><span class="gh-cell l0" title="No contributions on November 12th." aria-label="No contributions on November 12th."></span><span class="gh-cell l0" title="No contributions on November 13th." aria-label="No contributions on November 13th."></span><span class="gh-cell l1" title="3 contributions on November 14th." aria-label="3 contributions on November 14th."></span></div><div class="gh-week"><span class="gh-cell l2" title="10 contributions on November 15th." aria-label="10 contributions on November 15th."></span><span class="gh-cell l1" title="1 contribution on November 16th." aria-label="1 contribution on November 16th."></span><span class="gh-cell l0" title="No contributions on November 17th." aria-label="No contributions on November 17th."></span><span class="gh-cell l0" title="No contributions on November 18th." aria-label="No contributions on November 18th."></span><span class="gh-cell l0" title="No contributions on November 19th." aria-label="No contributions on November 19th."></span><span class="gh-cell l0" title="No contributions on November 20th." aria-label="No contributions on November 20th."></span><span class="gh-cell l0" title="No contributions on November 21st." aria-label="No contributions on November 21st."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on November 22nd." aria-label="No contributions on November 22nd."></span><span class="gh-cell l0" title="No contributions on November 23rd." aria-label="No contributions on November 23rd."></span><span class="gh-cell l0" title="No contributions on November 24th." aria-label="No contributions on November 24th."></span><span class="gh-cell l0" title="No contributions on November 25th." aria-label="No contributions on November 25th."></span><span class="gh-cell l0" title="No contributions on November 26th." aria-label="No contributions on November 26th."></span><span class="gh-cell l0" title="No contributions on November 27th." aria-label="No contributions on November 27th."></span><span class="gh-cell l0" title="No contributions on November 28th." aria-label="No contributions on November 28th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on November 29th." aria-label="No contributions on November 29th."></span><span class="gh-cell l1" title="1 contribution on November 30th." aria-label="1 contribution on November 30th."></span><span class="gh-cell l0" title="No contributions on December 1st." aria-label="No contributions on December 1st."></span><span class="gh-cell l0" title="No contributions on December 2nd." aria-label="No contributions on December 2nd."></span><span class="gh-cell l0" title="No contributions on December 3rd." aria-label="No contributions on December 3rd."></span><span class="gh-cell l0" title="No contributions on December 4th." aria-label="No contributions on December 4th."></span><span class="gh-cell l0" title="No contributions on December 5th." aria-label="No contributions on December 5th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on December 6th." aria-label="No contributions on December 6th."></span><span class="gh-cell l0" title="No contributions on December 7th." aria-label="No contributions on December 7th."></span><span class="gh-cell l0" title="No contributions on December 8th." aria-label="No contributions on December 8th."></span><span class="gh-cell l0" title="No contributions on December 9th." aria-label="No contributions on December 9th."></span><span class="gh-cell l0" title="No contributions on December 10th." aria-label="No contributions on December 10th."></span><span class="gh-cell l1" title="8 contributions on December 11th." aria-label="8 contributions on December 11th."></span><span class="gh-cell l1" title="1 contribution on December 12th." aria-label="1 contribution on December 12th."></span></div><div class="gh-week"><span class="gh-cell l0" title="No contributions on December 13th." aria-label="No contributions on December 13th."></span><span class="gh-cell l0" title="No contributions on December 14th." aria-label="No contributions on December 14th."></span><span class="gh-cell l0" title="No contributions on December 15th." aria-label="No contributions on December 15th."></span><span class="gh-cell l0" title="No contributions on December 16th." aria-label="No contributions on December 16th."></span><span class="gh-cell l1" title="1 contribution on December 17th." aria-label="1 contribution on December 17th."></span><span class="gh-cell l2" title="16 contributions on December 18th." aria-label="16 contributions on December 18th."></span><span class="gh-cell gh-empty"></span></div></div>
+          </div>
+          <div class="gh-foot">
+            <span class="gh-note">every square is a day I showed up</span>
+            <span class="gh-legend">Less <i class="gh-cell l0"></i><i class="gh-cell l1"></i><i class="gh-cell l2"></i><i class="gh-cell l3"></i><i class="gh-cell l4"></i> More</span>
+          </div>
         </div>
+        <p class="gh-caption">Snapshot from <a href="https://github.com/avni-karutoki" target="_blank" rel="noopener">github.com/avni-karutoki</a> — hover any square for its day.</p>
       </div>
     </section>
+    <!-- END GENERATED GITHUB GRID -->
 
-    <!-- ============ projects ============ -->
-    <section class="section section-dark projects" id="projects">
+    <!-- ============ experience snapshot ============ -->
+    <section class="section snapshot-section" id="snapshot">
       <div class="wrap">
         <div class="section-head head-split" data-reveal>
           <div>
-            <span class="kicker">04 / SELECTED PROJECTS</span>
-            <h2>Things I've <em>actually shipped</em></h2>
-            <span class="head-script">small things, real people, live links</span>
+            <span class="kicker">✦ SNAPSHOT</span>
+            <h2>The short <em>version</em></h2>
           </div>
-          <p class="head-aside">Most of my work sits at the edge of learning and shipping. Here's what's out in the world — and what's next.</p>
+          <a href="experience.html" class="text-link magnetic">Full experience <span aria-hidden="true">↗</span></a>
         </div>
 
-        <div class="project-grid">
-          <article class="project-card tilt" data-reveal>
-            <div class="project-top"><span class="project-num">01</span><span class="project-status">LIVE · 2026</span></div>
-            <div class="project-art pa-one"><svg aria-hidden="true"><use href="#d-book"/></svg><span class="pa-letter">K</span></div>
-            <h3>Karutoki Blogs</h3>
-            <p>My writing side, live: a little home for poems, blogs and midnight talks — six reader-chosen themes and a searchable archive.</p>
-            <div class="project-stack"><span>Next.js</span><span>Vercel</span><span>Custom themes</span></div>
-            <a class="project-link" href="https://karutoki-blogs.vercel.app/" target="_blank" rel="noopener">Live site <i aria-hidden="true">↗</i></a>
-          </article>
-
-          <article class="project-card tilt" data-reveal style="--d:1">
-            <div class="project-top"><span class="project-num">02</span><span class="project-status">LIVE · 2026</span></div>
-            <div class="project-art pa-two"><svg aria-hidden="true"><use href="#d-code"/></svg><span class="pa-letter">A</span></div>
-            <h3>This portfolio</h3>
-            <p>A burgundy, doodle-filled corner of the internet with two themes, a scroll-driven story, and clean links to the writing side.</p>
-            <div class="project-stack"><span>HTML</span><span>CSS</span><span>Vanilla JS</span></div>
-            <a class="project-link" href="#home">View it <i aria-hidden="true">↗</i></a> <a class="project-link code-link" href="https://github.com/avni-karutoki/portfolio" target="_blank" rel="noopener">Code <i aria-hidden="true">↗</i></a>
-          </article>
-
-          <article class="project-card tilt" data-reveal style="--d:2">
-            <div class="project-top"><span class="project-num">03</span><span class="project-status dim">IN PROGRESS</span></div>
-            <div class="project-art pa-three"><svg aria-hidden="true"><use href="#d-orbit"/></svg><span class="pa-letter">AI</span></div>
-            <h3>Lab notes</h3>
-            <p>Small experiments from CSE–AI — models, prompts, and the things that didn't work (yet). Notes get published when they're honest.</p>
-            <div class="project-stack"><span>Python</span><span>NumPy</span><span>Jupyter</span></div>
-            <span class="project-link muted">Coming soon <i aria-hidden="true">✦</i></span>
-          </article>
-
-          <article class="project-card project-empty tilt" data-reveal style="--d:3">
-            <div class="project-top"><span class="project-num">04</span><span class="project-status dim">NEXT SLOT</span></div>
-            <div class="project-art pa-four"><svg aria-hidden="true"><use href="#d-plane"/></svg></div>
-            <h3>Something is coming</h3>
-            <p>This spot is on purpose. Whatever gets built next weekend goes here first.</p>
-            <span class="project-link muted">Watch this space <i aria-hidden="true">✦</i></span>
-          </article>
+        <div class="snapshot-list">
+          <a class="snapshot-item" href="experience.html" data-reveal>
+            <span class="snap-date">2026 — PRESENT</span>
+            <span class="snap-main"><b>First-year B.Tech student</b><small>Computer Science &amp; AI — programming, maths and how systems think.</small></span>
+            <span class="snap-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="snapshot-item" href="experience.html" data-reveal style="--d:1">
+            <span class="snap-date">2026 — PRESENT</span>
+            <span class="snap-main"><b>Founder &amp; writer — Karutoki Blogs</b><small>Poems, blogs and midnight talks, shipped as a themed reading experience.</small></span>
+            <span class="snap-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="snapshot-item" href="experience.html" data-reveal style="--d:2">
+            <span class="snap-date">2026</span>
+            <span class="snap-main"><b>Hackathon builder</b><small>Rapid prototyping with a team, against the clock, until something real exists.</small></span>
+            <span class="snap-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ============ experience ============ -->
-    <section class="section experience" id="experience">
+    <!-- ============ toolkit preview ============ -->
+    <section class="section section-dark home-toolkit" id="home-toolkit">
+      <div class="tk-bgword" aria-hidden="true">toolkit</div>
       <div class="wrap">
-        <div class="section-head head-split" data-reveal>
-          <div>
-            <span class="kicker">05 / EXPERIENCE</span>
-            <h2>Where I've <em>been showing up</em></h2>
-            <span class="head-script">roles, rooms &amp; late nights</span>
-          </div>
-          <p class="head-aside">A first-year student with a few real roles and a lot of "I'll try it" energy. Dates and details are easy to edit in `index.html`.</p>
-        </div>
-
-        <div class="exp-layout">
-          <div class="exp-list">
-            <article class="exp-item" data-reveal>
-              <span class="exp-date">2026 — PRESENT</span>
-              <div class="exp-body">
-                <span class="exp-org">B.TECH · COMPUTER SCIENCE &amp; AI</span>
-                <h3>First-year student</h3>
-                <p>Building a base in programming, maths and AI fundamentals while figuring out how real systems are designed.</p>
-                <div class="exp-tags"><span>Python</span><span>C</span><span>Web fundamentals</span><span>Git</span></div>
-              </div>
-            </article>
-
-            <article class="exp-item" data-reveal style="--d:1">
-              <span class="exp-date">2026 — PRESENT</span>
-              <div class="exp-body">
-                <span class="exp-org">KARUTOKI BLOGS</span>
-                <h3>Founder &amp; writer <span class="side-note">· writing side</span></h3>
-                <p>Started a publication for poems, blogs and midnight talks — writing, editing, and shipping a themed reading experience.</p>
-                <div class="exp-tags"><span>Writing</span><span>Editing</span><span>Next.js</span><span>Community</span></div>
-              </div>
-            </article>
-
-            <article class="exp-item" data-reveal style="--d:2">
-              <span class="exp-date">2026</span>
-              <div class="exp-body">
-                <span class="exp-org">COLLEGE &amp; COMMUNITY</span>
-                <h3>Volunteer &amp; participant</h3>
-                <p>Showing up for events, helping where needed, and collecting contexts I couldn't have learned from a syllabus.</p>
-                <div class="exp-tags"><span>Events</span><span>Teamwork</span><span>Curiosity</span></div>
-              </div>
-            </article>
-          </div>
-
-          <aside class="exp-proof" data-reveal style="--d:1">
-            <span class="proof-label">PROOF OF WORK</span>
-            <div class="proof-row"><b>08</b><span>pieces published</span></div>
-            <div class="proof-row"><b>03</b><span>ways of writing</span></div>
-            <div class="proof-row"><b>01</b><span>live publication</span></div>
-            <p class="proof-note">More to add here as the years go by — this page is a living document.<svg class="inline-doodle"><use href="#d-underline"/></svg></p>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ process ============ -->
-    <section class="section process" id="process">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <span class="kicker">06 / HOW IT HAPPENS</span>
-          <h2>A very <em>unserious</em> process</h2>
-          <span class="head-script">for slightly serious things</span>
-        </div>
-        <div class="process-line" data-reveal>
-          <div class="step"><span class="step-num">01</span><div class="step-icon"><svg><use href="#d-bulb"/></svg></div><h3>Notice</h3><p>Collect the tiny things — a line, a look, a half-thought on the way to class.</p></div>
-          <div class="step"><span class="step-num">02</span><div class="step-icon"><svg><use href="#d-scribble"/></svg></div><h3>Imagine</h3><p>Let the idea be messy first. It can become something shaped later.</p></div>
-          <div class="step"><span class="step-num">03</span><div class="step-icon"><svg><use href="#d-pen"/></svg></div><h3>Make</h3><p>Words, code, pixels — whatever the idea needs to exist in the world.</p></div>
-          <div class="step"><span class="step-num">04</span><div class="step-icon"><svg><use href="#d-plane"/></svg></div><h3>Share</h3><p>Send it out gently, and hope it lands in the right hands at the right time.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ words ============ -->
-    <section class="section section-dark words" id="words">
-      <div class="wrap">
-        <div class="section-head head-split" data-reveal>
-          <div>
-            <span class="kicker">07 / NOTES TO SELF</span>
-            <h2>Lines I keep <em>coming back to</em></h2>
-          </div>
-          <p class="head-aside">Not testimonials — just words from my own little archive, on days I needed them.</p>
-        </div>
-        <div class="quote-grid">
-          <blockquote class="quote-card tilt" data-reveal>
-            <svg class="quote-mark"><use href="#d-sparkle"/></svg>
-            <p>“I choose something for myself and something else choose me.”</p>
-            <footer>— from a blog, on choosing</footer>
-          </blockquote>
-          <blockquote class="quote-card tilt" data-reveal style="--d:1">
-            <svg class="quote-mark"><use href="#d-sparkle"/></svg>
-            <p>“Fragile, yet fiercely determined to build the life she deserves.”</p>
-            <footer>— a midnight talk</footer>
-          </blockquote>
-          <blockquote class="quote-card tilt" data-reveal style="--d:2">
-            <svg class="quote-mark"><use href="#d-sparkle"/></svg>
-            <p>“The world goes quiet, and suddenly, everything speaks.”</p>
-            <footer>— after midnight</footer>
-          </blockquote>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ toolkit ============ -->
-    <section class="section toolkit" id="toolkit">
-      <div class="wrap toolkit-grid">
-        <div data-reveal>
-          <span class="kicker">08 / MY TOOLKIT</span>
-          <h2>Things I'm <em>learning with</em></h2>
+        <div class="section-head tk-head" data-reveal>
+          <span class="kicker">✦ TOOLKIT PREVIEW</span>
+          <h2>Small tools, <em>big jobs</em></h2>
           <span class="head-script">a work in progress, like me</span>
         </div>
-        <div class="tool-list" data-reveal style="--d:1">
-          <div class="tool-group"><span class="tool-label">CODE &amp; build</span><div class="chips"><span>Python</span><span>C</span><span>HTML / CSS</span><span>JavaScript</span><span>Git</span><span>React (soon)</span></div></div>
-          <div class="tool-group"><span class="tool-label">CREATE &amp; think</span><div class="chips"><span>Figma</span><span>Canva</span><span>Notion</span><span>VS Code</span><span>Google Docs</span><span>LibreOffice</span></div></div>
-          <div class="tool-group"><span class="tool-label">currently curious about</span><div class="chips"><span>neural networks</span><span>design systems</span><span>typography</span><span>film photography</span></div></div>
+
+        <div class="tk-marquee" data-reveal aria-label="Tools Avni uses: Python, C, HTML and CSS, JavaScript, Git and GitHub, Figma, Notion, VS Code, writing">
+          <div class="tk-track">
+            <span>Python</span><span>C</span><span>HTML / CSS</span><span>JavaScript</span><span>Git</span><span>GitHub</span><span>VS Code</span>
+            <span aria-hidden="true">Python</span><span aria-hidden="true">C</span><span aria-hidden="true">HTML / CSS</span><span aria-hidden="true">JavaScript</span><span aria-hidden="true">Git</span><span aria-hidden="true">GitHub</span><span aria-hidden="true">VS Code</span>
+          </div>
+        </div>
+        <div class="tk-marquee" data-reveal aria-hidden="true">
+          <div class="tk-track tk-reverse">
+            <span>Next.js</span><span>Figma</span><span>Notion</span><span>Canva</span><span>Vercel</span><span>Writing &amp; editing</span><span>Curiosity</span>
+            <span>Next.js</span><span>Figma</span><span>Notion</span><span>Canva</span><span>Vercel</span><span>Writing &amp; editing</span><span>Curiosity</span>
+          </div>
+        </div>
+
+        <div class="tk-foot" data-reveal>
+          <a href="about.html#toolkit" class="text-link magnetic">See the full toolkit <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
 
-    <!-- ============ writing ============ -->
-    <section class="section writing" id="writing">
-      <div class="wrap">
-        <div class="section-head head-split" data-reveal>
-          <div>
-            <span class="kicker">09 / KARUTOKI · CREATIVE SIDE</span>
-            <span class="side-badge">Writing &amp; creative work</span>
-            <h2>Words that kept me <em>up</em></h2>
-            <span class="head-script">where the engineer picks up a pen</span>
-          </div>
-          <p class="head-aside">A separate home for poems, blogs and midnight talks — the softer half of this portfolio.</p>
-        </div>
-
-        <a class="writing-feature" href="https://karutoki-blogs.vercel.app/writings" target="_blank" rel="noopener" data-reveal>
-          <span class="wf-kicker">KARUTOKI BLOGS · WRITINGS</span>
-          <span class="wf-main">Where silence finds its words <i aria-hidden="true">↗</i></span>
-          <span class="wf-sub">Poems ✦ Blogs ✦ Midnight talks</span>
-        </a>
-      </div>
-    </section>
-
-    <!-- ============ contact ============ -->
-    <section class="section section-dark contact" id="contact">
-      <div class="contact-doodles" aria-hidden="true">
-        <svg class="doodle c-d1"><use href="#d-star"/></svg>
-        <svg class="doodle c-d2"><use href="#d-heart"/></svg>
-        <svg class="doodle c-d3"><use href="#d-sparkle"/></svg>
-        <svg class="doodle c-d4"><use href="#d-plane"/></svg>
-        <svg class="doodle c-d5"><use href="#d-flower"/></svg>
-      </div>
-      <div class="wrap">
-        <div class="contact-inner">
-          <div class="contact-copy" data-reveal>
-            <span class="kicker">10 / SAY HELLO</span>
-            <h2>LET'S MAKE<br><em>something</em><br>worth remembering</h2>
-            <p class="contact-note">Got a project, a poem, a wild idea, or just want to say hi? My inbox is always open.<svg class="inline-doodle"><use href="#d-underline"/></svg></p>
-            <a class="big-email magnetic" href="mailto:goelavni01@gmail.com">goelavni01@gmail.com <span aria-hidden="true">↗</span></a>
-            <div class="socials">
-              <a href="https://karutoki-blogs.vercel.app/" target="_blank" rel="noopener" aria-label="Karutoki Blogs">KARUTOKI BLOGS ↗</a>
-              <a href="https://github.com/avni-karutoki" target="_blank" rel="noopener" aria-label="GitHub">GITHUB ↗</a>
-              <a href="https://www.linkedin.com/in/avni-karutoki" target="_blank" rel="noopener" aria-label="LinkedIn">LINKEDIN ↗</a>
-              <a href="https://medium.com/@goelavni01" target="_blank" rel="noopener" aria-label="Medium">MEDIUM ↗</a>
-              <a href="https://substack.com/@karutoki" target="_blank" rel="noopener" aria-label="Substack">SUBSTACK ↗</a>
-              <a href="https://x.com/avnikarutoki" target="_blank" rel="noopener" aria-label="X">X ↗</a>
-            </div>
-          </div>
-
-          <form class="contact-form" id="contactForm" data-reveal style="--d:1">
-            <div class="form-top"><span>send a little note</span><svg><use href="#d-pen"/></svg></div>
-            <label>Your name<input type="text" id="cName" name="name" placeholder="what should I call you?" required></label>
-            <label>Your email<input type="email" id="cEmail" name="email" placeholder="you@somewhere.com" required></label>
-            <label>Your message<textarea id="cMessage" name="message" rows="4" placeholder="tell me everything (or just hello)" required></textarea></label>
-            <button type="submit" class="solid-btn form-submit magnetic">Send it <span aria-hidden="true">↗</span></button>
-            <p class="form-hint">This opens your email app — no data goes anywhere else.</p>
-          </form>
+    <!-- ============ big contact CTA ============ -->
+    <section class="section section-dark home-cta" id="home-cta">
+      <div class="wrap home-cta-inner" data-reveal>
+        <span class="kicker">✦ SAY HELLO</span>
+        <h2>Let's build something<br><em>worth remembering</em></h2>
+        <p>Got a project, a hackathon team, a wild idea — or just want to say hi? My inbox is open.</p>
+        <div class="home-cta-buttons">
+          <a class="solid-btn magnetic" href="mailto:goelavni01@gmail.com">goelavni01@gmail.com <span aria-hidden="true">↗</span></a>
+          <a class="ghost-btn magnetic" href="https://github.com/avni-karutoki" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="ghost-btn magnetic" href="https://codolio.com/profile/karutoki" target="_blank" rel="noopener">Codolio ↗</a>
+          <a class="ghost-btn magnetic" href="https://www.linkedin.com/in/avni-karutoki" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
       </div>
     </section>
   </main>
-
-  <!-- ============ footer ============ -->
   <footer class="footer">
     <div class="wrap foot-inner">
-      <a class="brand foot-brand" href="#home"><span class="brand-mark">A<span class="brand-star">✦</span></span><span class="brand-text"><strong>Avni Goel</strong><small>b.tech cse–ai · writer</small></span></a>
+      <a class="brand foot-brand" href="index.html"><span class="brand-mark">A<span class="brand-star">✦</span></span><span class="brand-text"><strong>Avni Goel</strong><small>b.tech cse–ai · writer</small></span></a>
       <p>© 2026 Avni Goel. Built with curiosity &amp; too much coffee.</p>
-      <a href="#home" class="back-top magnetic">Back to top <span aria-hidden="true">↑</span></a>
+      <a href="index.html" class="back-top magnetic">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
-
-  <script src="script.js" defer></script>
+<script src="script.js" defer></script>
 </body>
 </html>
